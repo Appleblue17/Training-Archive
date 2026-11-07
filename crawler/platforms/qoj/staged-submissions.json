@@ -1002,5 +1002,17 @@
     "submit_time": "2026-11-05T15:34:57+08:00",
     "problem_link": "https://qoj.ac/problem/124",
     "submission_link": "https://qoj.ac/submission/3375735"
+  },
+  {
+    "submission_id": "#3386960",
+    "problem_id": "7931",
+    "problem_name": "Probing the Disk",
+    "status": "AC",
+    "time": "7ms",
+    "memory": "4524kb",
+    "language": "C++14",
+    "submit_time": "2026-11-06T13:01:46+08:00",
+    "problem_link": "https://qoj.ac/contest/1447/problem/7931",
+    "submission_link": "https://qoj.ac/submission/3386960"
   }
 ]

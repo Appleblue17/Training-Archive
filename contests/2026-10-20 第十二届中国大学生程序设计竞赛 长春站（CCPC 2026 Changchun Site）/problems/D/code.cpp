@@ -1,13 +1,11 @@
 #pragma GCC optimize(2)
 #include <bits/stdc++.h>
-#include <boost/multiprecision/cpp_int.hpp>
 using namespace std;
-using boost::multiprecision::int256_t;
 #define int __int128
 // #define int long long
 #define ll long long
 // #define i128 __int128
-const int N=110,INF=9e18;
+const int N=110, INF=((int)1)<<120;
 
 int exgcd(int a,int b,int& x,int& y){
     if(!b){
@@ -39,56 +37,40 @@ bool feasible_lp(const vector<Line>& ls, long double& sx, long double& sy,
                  int& xlo, int& xhi, int& ylo, int& yhi) {
     vector<pair<long double,long double>> pts;
     int n = ls.size();
-    bool got = false;
-    int256_t xmn = 0, xmd = 1, xMx = 0, xMd = 1;
-    int256_t ymn = 0, ymd = 1, yMx = 0, yMd = 1;
+    long double xmin = 1e100L, xmax = -1e100L;
+    long double ymin = 1e100L, ymax = -1e100L;
     for (int i = 0; i < n; ++i) {
         for (int j = i + 1; j < n; ++j) {
-            int256_t a1 = ls[i].a, b1 = ls[i].b, c1 = ls[i].c;
-            int256_t a2 = ls[j].a, b2 = ls[j].b, c2 = ls[j].c;
-            int256_t det = a1 * b2 - a2 * b1;
+            __int128 a1 = ls[i].a, b1 = ls[i].b, c1 = ls[i].c;
+            __int128 a2 = ls[j].a, b2 = ls[j].b, c2 = ls[j].c;
+            __int128 det = a1 * b2 - a2 * b1;
             if (det == 0) continue;
-            int256_t numx = c1 * b2 - c2 * b1;
-            int256_t numy = a1 * c2 - a2 * c1;
-            if (det < 0) { det = -det; numx = -numx; numy = -numy; }
-            long double x = numx.convert_to<long double>() / det.convert_to<long double>();
-            long double y = numy.convert_to<long double>() / det.convert_to<long double>();
+            __int128 numx = c1 * b2 - c2 * b1;
+            __int128 numy = a1 * c2 - a2 * c1;
+            long double x = (long double)numx / (long double)det;
+            long double y = (long double)numy / (long double)det;
             bool ok = true;
             for (auto& L : ls) {
-                if ((int256_t)L.a * numx + (int256_t)L.b * numy > (int256_t)L.c * det) {
+                if ((long double)L.a * x + (long double)L.b * y > (long double)L.c + 1e-9L) {
                     ok = false;
                     break;
                 }
             }
             if (ok) {
                 pts.push_back({x, y});
-                if (!got) {
-                    xmn = xMx = numx; xmd = xMd = det;
-                    ymn = yMx = numy; ymd = yMd = det;
-                    got = true;
-                } else {
-                    if (numx * xmd < xmn * det) { xmn = numx; xmd = det; }
-                    if (numx * xMd > xMx * det) { xMx = numx; xMd = det; }
-                    if (numy * ymd < ymn * det) { ymn = numy; ymd = det; }
-                    if (numy * yMd > yMx * det) { yMx = numy; yMd = det; }
-                }
+                xmin = min(xmin, x); xmax = max(xmax, x);
+                ymin = min(ymin, y); ymax = max(ymax, y);
             }
         }
     }
-    if (!got) return false;
+    if (pts.empty()) return false;
 
-    auto ceil_div = [](int256_t num, int256_t den) -> int256_t {
-        if (num >= 0) return (num + den - 1) / den;
-        return -((-num) / den);
-    };
-    auto floor_div = [](int256_t num, int256_t den) -> int256_t {
-        if (num >= 0) return num / den;
-        return -((-num + den - 1) / den);
-    };
-    xlo = ceil_div(xmn, xmd).convert_to<__int128>();
-    xhi = floor_div(xMx, xMd).convert_to<__int128>();
-    ylo = ceil_div(ymn, ymd).convert_to<__int128>();
-    yhi = floor_div(yMx, yMd).convert_to<__int128>();
+    long double scale = max(max(fabsl(xmin), fabsl(xmax)), max(fabsl(ymin), fabsl(ymax)));
+    long double tol = 1e-7L * (1.0L + scale);
+    xlo = ceill(xmin - tol);
+    xhi = floorl(xmax + tol);
+    ylo = ceill(ymin - tol);
+    yhi = floorl(ymax + tol);
 
     sx = sy = 0;
     for (auto& p : pts) {
@@ -100,20 +82,20 @@ bool feasible_lp(const vector<Line>& ls, long double& sx, long double& sy,
     return true;
 }
 
-int256_t floordiv256(int256_t n, int256_t d) {
+__int128 floordiv256(__int128 n, __int128 d) {
     if (n >= 0) return n / d;
     return -((-n + d - 1) / d);
 }
-int256_t ceildiv256(int256_t n, int256_t d) {
+__int128 ceildiv256(__int128 n, __int128 d) {
     if (n >= 0) return (n + d - 1) / d;
     return -((-n) / d);
 }
 
 bool try_t_value(const vector<Line>& base, int tv, int& X, int& Y) {
-    int256_t lo = -(((int256_t)1) << 240);
-    int256_t hi =  (((int256_t)1) << 240);
+    __int128 lo = -(((__int128)1) << 120);
+    __int128 hi =  (((__int128)1) << 120);
     for (auto& L : base) {
-        int256_t rem = (int256_t)L.c - (int256_t)L.b * tv;
+        __int128 rem = (__int128)L.c - (__int128)L.b * tv;
         if (L.a == 0) {
             if (rem < 0) return false;
         } else if (L.a > 0) {
@@ -123,11 +105,11 @@ bool try_t_value(const vector<Line>& base, int tv, int& X, int& Y) {
         }
     }
     if (lo > hi) return false;
-    int256_t sv = lo;
+    __int128 sv = lo;
     for (auto& L : base) {
-        if ((int256_t)L.a * sv + (int256_t)L.b * tv > (int256_t)L.c) return false;
+        if ((__int128)L.a * sv + (__int128)L.b * tv > (__int128)L.c) return false;
     }
-    X = sv.convert_to<__int128>();
+    X = (int)sv;
     Y = tv;
     return true;
 }
@@ -147,7 +129,7 @@ bool solve_ilp_rec(const vector<Line>& base, int xlo, int xhi,
     auto exact = [&](int px, int py) -> bool {
         if (px < xlo || px > xhi || py < ylo || py > yhi) return false;
         for (auto& L : base) {
-            if ((int256_t)L.a * px + (int256_t)L.b * py > (int256_t)L.c) return false;
+            if ((__int128)L.a * px + (__int128)L.b * py > (__int128)L.c) return false;
         }
         return true;
     };
@@ -208,7 +190,7 @@ bool solve_ilp(const vector<Line>& ls, int& X, int& Y) {
 
     auto exact0 = [&](int px, int py) -> bool {
         for (auto& L : ls) {
-            if ((int256_t)L.a * px + (int256_t)L.b * py > (int256_t)L.c) return false;
+            if ((__int128)L.a * px + (__int128)L.b * py > (__int128)L.c) return false;
         }
         return true;
     };
@@ -240,7 +222,7 @@ bool solve_ilp(const vector<Line>& ls, int& X, int& Y) {
     // 1-D interval for the first variable s.  Sample t and try the interval's
     // left endpoint; this finds a point in a few tries when the feasible set
     // is not extremely thin.
-    int256_t trange = (int256_t)yhi - (int256_t)ylo;
+    __int128 trange = (__int128)yhi - (__int128)ylo;
     auto try_t = [&](int tv) -> bool { return try_t_value(ls, tv, X, Y); };
     if (try_t(ylo) || try_t(yhi)) return true;
     int ty = llroundl(y);
@@ -260,8 +242,8 @@ bool solve_ilp(const vector<Line>& ls, int& X, int& Y) {
         for (int it = 0; it < 20000; ++it) {
             rng ^= rng << 13; rng ^= rng >> 7; rng ^= rng << 17;
             unsigned long long r = rng >> 1;
-            int256_t off = (trange * (int256_t)r) / (((int256_t)1) << 63);
-            int tv = ylo + off.convert_to<__int128>();
+            __int128 off = (trange * (__int128)r) / (((__int128)1) << 63);
+            int tv = ylo + (int)off;
             if (try_t(tv)) return true;
         }
     }
@@ -356,6 +338,74 @@ bool split_by_enum(int A, int B, int C, int D, int X, int Y, int K,
 ll T,a_,b_,c_;
 int a,b,c,g;
 
+int gcd128(int a, int b) {
+    if (a < 0) a = -a;
+    if (b < 0) b = -b;
+    while (b) { int t = a % b; a = b; b = t; }
+    return a;
+}
+
+// When X+Y is close to 2K, the feasible strip has only a few possible sums
+// w = x+y.  Enumerate w and solve the integrality congruence for x.
+bool split_by_sum(int b, int c, int g, int X, int Y, int K,
+                  int& xo, int& yo) {
+    int L = X + Y - K;
+    int width = K - L; // 2K - (X+Y)
+    if (width < 0) return false;
+    int P = g * (b - c);
+    int gg = gcd128(P, K);
+    int mod = K / gg;
+    int aa = P / gg;
+    aa %= mod; if (aa < 0) aa += mod;
+    int inv = 0;
+    if (mod > 1) {
+        int al, be;
+        exgcd(aa, mod, al, be);
+        inv = al % mod; if (inv < 0) inv += mod;
+    }
+
+    auto check_w = [&](int w) -> bool {
+        int Q = g * c * w;
+        if (Q % gg) return false;
+        int bb = (-Q / gg) % mod;
+        if (bb < 0) bb += mod;
+        int x0 = (mod == 1) ? 0 : (bb * inv) % mod;
+        int lo = max((int)0, w - Y);
+        int hi = min(X, w);
+        if (lo > hi) return false;
+        int x = x0;
+        if (x < lo) x += ((lo - x + mod - 1) / mod) * mod;
+        if (x <= hi) {
+            xo = x;
+            yo = w - x;
+            return true;
+        }
+        return false;
+    };
+
+    if (width <= 200000) {
+        for (int w = L; w <= K; ++w) {
+            if (check_w(w)) return true;
+        }
+    } else {
+        if (check_w(L) || check_w(K)) return true;
+        int mid = L + width / 2;
+        if (check_w(mid)) return true;
+        unsigned long long rng = 88172645463325252ULL;
+        rng ^= (unsigned long long)(long long)X;
+        rng *= 0x9E3779B97F4A7C15ULL;
+        rng ^= (unsigned long long)(long long)Y;
+        for (int it = 0; it < 20000; ++it) {
+            rng ^= rng << 13; rng ^= rng >> 7; rng ^= rng << 17;
+            unsigned long long r = rng >> 11;
+            long double frac = (long double)r / 9007199254740992.0L;
+            int w = L + (int)((long double)width * frac);
+            if (check_w(w)) return true;
+        }
+    }
+    return false;
+}
+
 bool solve(int d){
     int u,v;
     exgcd(b,c,u,v);
@@ -422,13 +472,23 @@ bool solve(int d){
             {   C-D,    A+B,     K }           // x+y <= K      :  (C-D)s + (A+B)t <= K
         }; // as+bt<=c
 
-        int s=0,t=0;
+        int x=0,y=0;
         bool got=false;
-        if(min(X,Y) <= 200000) got=split_by_enum(A,B,C,D,X,Y,K,s,t);
-        if(!got) got=solve_ilp(ls,s,t);
+        // Cheap exact pruning: one of these pairs is already in S_k.
+        // (The third condition must be X+Y <= K, not >= K.)
+        if (X >= K) { x = K; y = 0; got = true; }
+        else if (Y >= K) { x = 0; y = K; got = true; }
+        else if (X + Y <= K) { x = 0; y = 0; got = true; }
+        if (!got) {
+            got = split_by_sum(b, c, g, X, Y, K, x, y);
+        }
+        if (!got) {
+            int s=0,t=0;
+            if(min(X,Y) <= 200000) got=split_by_enum(A,B,C,D,X,Y,K,s,t);
+            if(!got) got=solve_ilp(ls,s,t);
+            if(got){ x=A*t + C*s; y=B*t - D*s; }
+        }
         if(got){
-            int x=A*t + C*s;
-            int y=B*t - D*s;
             // cout<<"! find: "<<t<<","<<s<<" "<<x<<","<<y<<" "<<x+y<<endl;
             // cout<<"  X,Y = "<<X<<" "<<Y<<"  lim = "<<X+Y-K<<" "<<K<<endl;
             
