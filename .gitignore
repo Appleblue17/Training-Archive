@@ -62,6 +62,7 @@ __pycache__/
 # crawler（仅忽略 log 与运行时临时文件；config / 状态 / 订阅均跟踪）
 crawler/chrome-linux64
 crawler/chromedriver-linux64
+crawler/chrome-profile
 crawler/global.log.json
 crawler/new-contests.json
 crawler/alarms.json

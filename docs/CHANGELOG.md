@@ -15,6 +15,12 @@
 
 ### Added
 
+- **持久化 Chrome profile + 手动登录**（`crawler/platforms/base.py`、`crawler/scripts/manual_login.py`）：
+  爬虫默认用 `crawler/chrome-profile` 作为 Chrome 用户目录，Cookie 跨运行保留；QOJ
+  `login()` 先检查是否已登录，已登录则直接复用不再重走登录页。新增
+  `manual_login.py qoj`：在服务器以 CDP（`--remote-debugging-port=9222`）启动非无头
+  Chrome，通过 SSH 隧道在本机 Chrome 的 `chrome://inspect` 里人工通过 Cloudflare
+  完成登录；脚本占用 daemon 锁，期间定时任务自动跳过。`CHROME_PROFILE_DIR=0` 可退回临时 profile
 - **跨平台端到端测试脚本**（`crawler/scripts/e2e_test.py`）：`check` / `unit` / `offline` /
   `live` / `service` / `events`；所有写操作在 `.e2e/` 隔离沙箱（本地裸 origin）内执行，
   不污染真实仓库、不向 GitHub 推送、不改真实订阅。`offline` 覆盖编排逻辑与特殊情况
