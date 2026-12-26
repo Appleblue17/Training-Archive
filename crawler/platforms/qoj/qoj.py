@@ -82,6 +82,33 @@ class QOJCrawler(BaseCrawler):
         else:
             self.log("info", "Login successful with username and password.")
 
+    def try_login_with_session_cookie(self, cookie_value):
+        """用本地已登录浏览器的 __Host-UOJSESSID 恢复登录态，跳过登录页及其 CF 挑战。
+
+        登录页往往被 Cloudflare 重点挑战（/ 首页反而能过），直接带 session cookie
+        访问首页即可免去登录流程。
+        """
+        try:
+            self.driver.get("https://qoj.ac/")
+            self.driver.add_cookie(
+                {
+                    "name": "__Host-UOJSESSID",
+                    "value": cookie_value,
+                    "path": "/",
+                    "secure": True,
+                    "httpOnly": True,
+                }
+            )
+            self.driver.get("https://qoj.ac/")
+        except Exception as e:
+            self.log("error", f"Failed to apply QOJ_SESSION_COOKIE: {e}")
+            return False
+        if self.is_logged_in():
+            self.log("info", "Login successful with session cookie.")
+            return True
+        self.log("warning", "QOJ_SESSION_COOKIE did not produce a logged-in session.")
+        return False
+
     def login(self):
         username = os.getenv("QOJ_USERNAME")
         password = os.getenv("QOJ_PASSWORD")
@@ -100,11 +127,15 @@ class QOJCrawler(BaseCrawler):
         if self.is_logged_in():
             self.log("info", "Already logged in (persistent Chrome profile); reusing session.")
             return
+        # 其次：用本地已登录浏览器导出的 session cookie（QOJ_SESSION_COOKIE）。
+        session_cookie = (os.getenv("QOJ_SESSION_COOKIE") or "").strip()
+        if session_cookie and self.try_login_with_session_cookie(session_cookie):
+            return
         if not password:
             self.log(
                 "fatal",
                 "Not logged in and QOJ_PASSWORD is not set. "
-                "Run crawler/scripts/manual_login.py to log in manually first.",
+                "Run crawler/scripts/manual_login.py or set QOJ_SESSION_COOKIE.",
             )
             return
 

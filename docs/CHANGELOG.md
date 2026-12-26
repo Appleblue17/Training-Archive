@@ -15,6 +15,7 @@
 
 ### Added
 
+- **QOJ session cookie 登录**（`QOJ_SESSION_COOKIE`）：登录页被 Cloudflare 拦截时，可直接填本地已登录浏览器的 `__Host-UOJSESSID`，爬虫跳过登录页直接恢复登录态（留空回退密码登录）
 - **持久化 Chrome profile + 手动登录**（`crawler/platforms/base.py`、`crawler/scripts/manual_login.py`）：
   爬虫默认用 `crawler/chrome-profile` 作为 Chrome 用户目录，Cookie 跨运行保留；QOJ
   `login()` 先检查是否已登录，已登录则直接复用不再重走登录页。新增
