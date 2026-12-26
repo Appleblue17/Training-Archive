@@ -586,6 +586,9 @@ class BaseCrawler:
         debug_port = _chromedriver_debug_port()
         if debug_port:
             driver_kwargs["port"] = int(debug_port)
+            # Chrome 111+ 默认拒绝非本机 origin 的 CDP WebSocket；
+            # chrome://inspect 的 DevTools 前端来自 appspot，需显式放行。
+            options.add_argument("--remote-allow-origins=*")
         try:
             self.driver = uc.Chrome(**driver_kwargs)
             self.driver.set_page_load_timeout(30)
