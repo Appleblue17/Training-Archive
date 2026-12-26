@@ -48,3 +48,26 @@ def test_contest_list_falls_back_to_cache(tmp_path):
     infos = c.fetch_contests_get_contest_list()
     assert len(infos) == 1
     assert infos[0]["link"] == "https://qoj.ac/contest/9"
+
+def test_unsubscribed_rows_are_not_logged_individually():
+    html = """<html><body><table><tbody>
+    <tr class="table-default"><td><a href="/contest/123">Wanted</a></td>
+      <td><a>2026-01-01 10:00:00</a></td><td>[5 hours]</td><td>?</td></tr>
+    <tr class="table-default"><td><a href="/contest/456">Other 1</a></td>
+      <td><a>2026-01-01 10:00:00</a></td><td>[5 hours]</td><td>?</td></tr>
+    <tr class="table-default"><td><a href="/contest/789">Other 2</a></td>
+      <td><a>2026-01-01 10:00:00</a></td><td>[5 hours]</td><td>?</td></tr>
+    </tbody></table></body></html>"""
+    c = QOJCrawler.__new__(QOJCrawler)
+    c.base_url = "https://qoj.ac"
+    c.platform_name = "qoj"
+    c.contests = []
+    c._only_links = {"https://qoj.ac/contest/123"}
+    logs = []
+    c.log = lambda level, msg, *a, **k: logs.append(msg)
+    c.fetch_page_with_browser = lambda url: html
+    c._load_subscriptions = lambda platform: [{"link": "https://qoj.ac/contest/123"}]
+    infos = c.fetch_contests_get_contest_list()
+    assert len(infos) == 1
+    assert not any("not subscribed" in m for m in logs)
+    assert any("unsubscribed skipped" in m for m in logs)
