@@ -17,7 +17,9 @@
     python3 ta.py uninstall [--system]          注销开机自启服务
     python3 ta.py install-qqbot [--system]      注册 QQ 群机器人服务
     python3 ta.py task --contests-only --links <url>   direct scheduled_task 参数
-    python3 ta.py report --links <url>          生成复盘报告
+    python3 ta.py report --links <url>          为指定订阅链接生成复盘报告
+    python3 ta.py report "contests/<文件夹>"    为指定比赛文件夹生成复盘报告
+    python3 ta.py report --all                  补生成全部缺 review 的已结束比赛（需显式确认）
     python3 ta.py qq-share --links <url>        QQ 群分享
     python3 ta.py qq-bot run|once               QQ 机器人前台运行
     python3 ta.py e2e check|unit|offline|live|service|events   端到端测试
