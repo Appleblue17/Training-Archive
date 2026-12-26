@@ -172,6 +172,7 @@ class QOJCrawler(BaseCrawler):
         contest_elements = soup.find_all("tr", class_=["table-default", "table-success"])
 
         contest_infos = []
+        unsubscribed = 0
         for contest in contest_elements:
             cols = contest.find_all("td")
             if len(cols) < 4:
@@ -182,9 +183,9 @@ class QOJCrawler(BaseCrawler):
             contest_link = urljoin(self.base_url, cols[0].find("a")["href"])
             contest_name = cols[0].find("a").text.strip()
 
-            # 未订阅的比赛跳过
+            # 未订阅的比赛跳过（/contests 有几千场，逐条打印会刷屏；只统计并在末尾汇总）
             if contest_link.rstrip("/") not in subscribed_links:
-                self.log("info", f"Contest {contest_name} is not subscribed, skipping.")
+                unsubscribed += 1
                 continue
 
             # If the contest already exists, skip it
@@ -274,6 +275,11 @@ class QOJCrawler(BaseCrawler):
                     "link": cached["link"],
                 })
 
+        self.log(
+            "info",
+            f"Scanned {len(contest_elements)} contest rows: "
+            f"{unsubscribed} unsubscribed skipped, {len(contest_infos)} subscribed to fetch.",
+        )
         return contest_infos
 
     def fetch_contests_get_problem_list(self, contest_info, contest_folder):

@@ -38,6 +38,7 @@
 
 ### Changed
 
+- **QOJ 列表解析不再逐条打印未订阅比赛**（`qoj.py`）：`/contests` 有几千场，原先每场都 log 一行 "is not subscribed, skipping" 刷屏；改为末尾汇总一行（扫描行数 / 跳过数 / 待抓数）
 - **Chrome 默认改为非无头**（`platforms/base.py`）：原默认 headless，QOJ 会被 Cloudflare 拦；现在只有 `CHROME_HEADLESS=1/true/yes` 才加 `--headless`，默认走非无头（无桌面的 Linux 用 `ta.py` 自动 xvfb）。无 `DISPLAY` 且非 headless 时启动 Chrome 会报清晰错误（提示用 `ta.py` 或设置 `CHROME_HEADLESS=1`）
 - **`daemon.log` 大小轮转**（`daemon.py`）：日志原会无上限增长；单文件达到 10MB 时
   轮转为 `daemon.log.1`（只保留一份历史，避免占满磁盘）。两个 `.gitignore` 均忽略
