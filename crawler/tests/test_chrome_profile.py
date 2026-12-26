@@ -91,3 +91,30 @@ def test_login_without_password_when_logged_out(monkeypatch):
     monkeypatch.delenv("QOJ_PASSWORD", raising=False)
     c.login()
     assert any(level == "fatal" and "manual_login" in msg for level, msg in logs)
+
+def test_login_uses_session_cookie(monkeypatch):
+    c = QOJCrawler.__new__(QOJCrawler)
+    c.log = lambda *a, **k: None
+    c.is_logged_in = lambda: False
+    used = []
+    c.try_login_with_session_cookie = lambda v: (used.append(v) or True)
+    c.try_login_with_password = lambda u, p: None
+    monkeypatch.setenv("QOJ_USERNAME", "someone")
+    monkeypatch.setenv("QOJ_PASSWORD", "secret")
+    monkeypatch.setenv("QOJ_SESSION_COOKIE", "abc123")
+    c.login()
+    assert used == ["abc123"]
+
+
+def test_login_falls_back_to_password_when_cookie_fails(monkeypatch):
+    c = QOJCrawler.__new__(QOJCrawler)
+    c.log = lambda *a, **k: None
+    c.is_logged_in = lambda: False
+    c.try_login_with_session_cookie = lambda v: False
+    called = []
+    c.try_login_with_password = lambda u, p: called.append((u, p))
+    monkeypatch.setenv("QOJ_USERNAME", "someone")
+    monkeypatch.setenv("QOJ_PASSWORD", "secret")
+    monkeypatch.setenv("QOJ_SESSION_COOKIE", "bad")
+    c.login()
+    assert called == [("someone", "secret")]
