@@ -235,8 +235,8 @@ def _qoj_enabled():
 
 def warn_if_qoj_headless():
     """QOJ 需要非无头（Xvfb）运行；手工直接跑 daemon.py 时最容易漏掉。"""
-    headless = os.environ.get("CHROME_HEADLESS", "1").strip().lower() not in (
-        "0", "false", "no",
+    headless = os.environ.get("CHROME_HEADLESS", "0").strip().lower() in (
+        "1", "true", "yes",
     )
     if headless and _qoj_enabled():
         log(

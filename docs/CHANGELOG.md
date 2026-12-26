@@ -15,6 +15,7 @@
 
 ### Added
 
+- **统一入口脚本 `ta.py`**：`python3 ta.py setup|run|sync|incremental|fire|remind|status|log|login|install|uninstall|install-qqbot|uninstall-qqbot|task|report|qq-share|qq-bot|alarm|clean-log|e2e|test`；自动使用项目 `.venv` Python（无需 activate），自动非无头并在无显示器的 Linux 上自动 `xvfb-run -a` 包裹；`install` 在 Linux 自动带 `--xvfb`
 - **QOJ session cookie 登录**（`QOJ_SESSION_COOKIE`）：登录页被 Cloudflare 拦截时，可直接填本地已登录浏览器的 `__Host-UOJSESSID`，爬虫跳过登录页直接恢复登录态（留空回退密码登录）
 - **持久化 Chrome profile + 手动登录**（`crawler/platforms/base.py`、`crawler/scripts/manual_login.py`）：
   爬虫默认用 `crawler/chrome-profile` 作为 Chrome 用户目录，Cookie 跨运行保留；QOJ
@@ -37,6 +38,7 @@
 
 ### Changed
 
+- **Chrome 默认改为非无头**（`platforms/base.py`）：原默认 headless，QOJ 会被 Cloudflare 拦；现在只有 `CHROME_HEADLESS=1/true/yes` 才加 `--headless`，默认走非无头（无桌面的 Linux 用 `ta.py` 自动 xvfb）。无 `DISPLAY` 且非 headless 时启动 Chrome 会报清晰错误（提示用 `ta.py` 或设置 `CHROME_HEADLESS=1`）
 - **`daemon.log` 大小轮转**（`daemon.py`）：日志原会无上限增长；单文件达到 10MB 时
   轮转为 `daemon.log.1`（只保留一份历史，避免占满磁盘）。两个 `.gitignore` 均忽略
   `daemon.log.1`

@@ -23,17 +23,26 @@ beijing = timezone(timedelta(hours=8))
 DISCARD = "discard"
 
 
+def _chrome_headless_requested():
+    """是否显式要求 headless（仅 CHROME_HEADLESS=1/true/yes 才生效）。
+
+    默认非无头：QOJ 在 headless 下会被 Cloudflare 拦，headless 只作为显式兜底，
+    不再作为默认入口。无桌面的 Linux 用 python3 ta.py ...（自动 xvfb-run）。
+    """
+    return os.environ.get("CHROME_HEADLESS", "0").strip().lower() in ("1", "true", "yes")
+
+
 def _chrome_launch_args():
     """Chrome 启动参数（headless / root 沙箱 / 容器 dev-shm）。
 
-    - 默认 headless；CHROME_HEADLESS=0/false/no 关闭（QOJ + xvfb 非无头）。
+    - 默认非无头；仅 CHROME_HEADLESS=1/true/yes 才无头（QOJ 反爬需要显示）。
     - 以 root 运行（服务器 / 容器常见）时 Chrome 沙箱会拒绝启动：
       "Running as root without --no-sandbox is not supported."
       此时自动加 --no-sandbox；非 root 也可用 CHROME_NO_SANDBOX=1 强制。
     - root 下同时加 --disable-dev-shm-usage，避免容器 /dev/shm 偏小导致渲染进程崩溃。
     """
     args = []
-    if os.environ.get("CHROME_HEADLESS", "1").strip().lower() not in ("0", "false", "no"):
+    if _chrome_headless_requested():
         args.append("--headless")
     geteuid = getattr(os, "geteuid", None)
     is_root = bool(geteuid and geteuid() == 0)
@@ -589,6 +598,18 @@ class BaseCrawler:
             # Chrome 111+ 默认拒绝非本机 origin 的 CDP WebSocket；
             # chrome://inspect 的 DevTools 前端来自 appspot，需显式放行。
             options.add_argument("--remote-allow-origins=*")
+        # 非无头需要显示；无桌面的 Linux 直接报清晰错误，而不是一段 Chrome 崩溃堆栈。
+        if (
+            not _chrome_headless_requested()
+            and sys.platform.startswith("linux")
+            and not os.environ.get("DISPLAY")
+        ):
+            self.log(
+                "fatal",
+                "Chrome needs a display (non-headless by default). "
+                "Use 'python3 ta.py ...' (auto xvfb-run) or wrap with "
+                "'xvfb-run -a env ...', or set CHROME_HEADLESS=1 to force headless.",
+            )
         try:
             self.driver = uc.Chrome(**driver_kwargs)
             self.driver.set_page_load_timeout(30)

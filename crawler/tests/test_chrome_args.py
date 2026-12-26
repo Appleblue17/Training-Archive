@@ -18,11 +18,14 @@ def _args(monkeypatch, root=False, headless=None, no_sandbox=None):
     return base._chrome_launch_args()
 
 
-def test_headless_by_default(monkeypatch):
-    assert "--headless" in _args(monkeypatch)
+def test_non_headless_by_default(monkeypatch):
+    """默认非无头：headless 只作为显式兜底，避免 QOJ 被 Cloudflare 拦。"""
+    assert "--headless" not in _args(monkeypatch)
 
 
-def test_headless_can_be_disabled(monkeypatch):
+def test_headless_only_when_explicitly_requested(monkeypatch):
+    assert "--headless" in _args(monkeypatch, headless="1")
+    assert "--headless" in _args(monkeypatch, headless="true")
     assert "--headless" not in _args(monkeypatch, headless="0")
 
 
