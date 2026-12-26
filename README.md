@@ -55,32 +55,32 @@ pnpm lint       # 代码检查
 
 ### 爬虫
 
+统一入口是根目录的 `ta.py`（自动使用项目内 `.venv`，自动走非无头 Chrome）。
+
 ```bash
-pip install -r crawler/requirements.txt
+# 1. 初始化：创建 .venv 并安装依赖（Chrome/Chromedriver 见下节）
+python3 ta.py setup
 
-# 爬虫单元测试（纯逻辑，不启动 Chrome；需先安装 requirements-dev.txt）
-pip install -r crawler/requirements-dev.txt
-python3 -m pytest crawler/tests
+# 2. 常用命令
+python3 ta.py run          # 守护进程主循环（前台）
+python3 ta.py sync         # 同步订阅：历史/过期立即爬，未来写入闹钟
+python3 ta.py incremental  # 提交增量同步
+python3 ta.py fire         # 闹钟到点触发
+python3 ta.py remind       # 赛前提醒检查
+python3 ta.py status       # 查看状态 / 日志概览
+python3 ta.py log 100      # 查看最近 100 行 daemon 日志
+python3 ta.py login qoj    # 登录页被 Cloudflare 拦时手动登录（非无头，自动 xvfb）
 
-# 默认模式：抓订阅比赛 + 全量增量提交（手动/临时）
-python3 crawler/scripts/scheduled_task.py
-# 只查订阅/新建比赛（有新建才回填其提交；高频触发推荐）
-python3 crawler/scripts/scheduled_task.py --contests-only
-# 只抓指定订阅链接（闹钟 fire / sync 补抓用）
-python3 crawler/scripts/scheduled_task.py --contests-only --links "https://qoj.ac/contest/123"
-# 提交增量模式（每日增量提交同步）
-python3 crawler/scripts/scheduled_task.py --submissions-only
-# 复盘报告（--links 按订阅链接反查生成，报告条件 = 订阅填了 end_time；--from-crawl 只对本次爬取新建的比赛生成）
-python3 crawler/scripts/report.py --links "https://qoj.ac/contest/123,https://qoj.ac/contest/456"
-python3 crawler/scripts/report.py --from-crawl
-python3 crawler/scripts/report.py --from-crawl --links "https://qoj.ac/contest/123"
-# 补生成：扫描所有缺报告的已结束比赛，或只生成指定比赛
-python3 crawler/scripts/report.py
-python3 crawler/scripts/report.py "contests/2026-08-01 xxx"
-# QQ 群分享（可选，config.json 的 ai_tasks.share.enabled 开启后 daemon 自动调用；NapCat 配置见 crawler/config.example.json 的 qq 块）
-python3 crawler/scripts/qq_share.py --links "https://qoj.ac/contest/123,https://qoj.ac/contest/456"
-python3 crawler/scripts/qq_share.py "contests/2026-08-01 xxx"
+# 3. 其他入口（参数原样透传给 crawler/scripts/ 下对应脚本）
+python3 ta.py task --contests-only --links "https://qoj.ac/contest/123"   # scheduled_task.py
+python3 ta.py report --links "https://qoj.ac/contest/123"                 # report.py
+python3 ta.py qq-share --links "https://qoj.ac/contest/123"               # qq_share.py
+python3 ta.py qq-bot run                                                  # qq_bot.py
+python3 ta.py test                                                        # 爬虫单元测试（先 ta.py setup --dev）
+python3 ta.py e2e offline                                                 # 端到端测试（check|unit|offline|live|service|events）
 ```
+
+`ta.py` 自动完成：使用项目根目录 `.venv` 的 Python（无需手动 activate）、强制 Chrome 非无头（Linux 无 `DISPLAY` 时自动用 `xvfb-run -a` 包裹）、把命令转发到对应脚本。手动登录说明见 [docs/notes.md](docs/notes.md)。
 
 爬虫会生成 `contests/` 数据目录与各平台日志文件（均已被 `.gitignore` 忽略）。
 
@@ -99,14 +99,14 @@ python3 crawler/scripts/qq_share.py "contests/2026-08-01 xxx"
 
 ```bash
 # 前台常驻轮询（调试用）
-python3 crawler/scripts/qq_bot.py run
+python3 ta.py qq-bot run
 # 拉取一次消息并处理（调试用）
-python3 crawler/scripts/qq_bot.py once
+python3 ta.py qq-bot once
 
 # 注册为独立自启服务（可单独管理，与 daemon 互不影响）
-python3 crawler/scripts/daemon.py install-qqbot
-sudo .venv/bin/python crawler/scripts/daemon.py install-qqbot --system   # 仅 Linux：系统级服务（开机即启动，需 sudo）
-python3 crawler/scripts/daemon.py uninstall-qqbot                        # 注销服务
+python3 ta.py install-qqbot
+sudo python3 ta.py install-qqbot --system   # 仅 Linux：系统级服务（开机即启动，需 sudo）
+python3 ta.py uninstall-qqbot               # 注销服务
 ```
 
 **指令列表**（须在群里 **@机器人** 才生效；`/status` 也可用自然语言，如「@机器人 状态」）：
@@ -136,20 +136,21 @@ python3 crawler/scripts/daemon.py uninstall-qqbot                        # 注�
 提供跨平台守护进程 `crawler/scripts/daemon.py`（完整流程：pull → 爬取 → 报告 → 清理 → 提交推送）：
 
 ```bash
-python3 crawler/scripts/daemon.py run             # 主循环（前台运行；安装为服务后由系统拉起）
-python3 crawler/scripts/daemon.py sync            # 同步订阅：历史/过期立即爬，未来比赛写入闹钟
-python3 crawler/scripts/daemon.py fire            # 闹钟到点触发（无到期安静退出）
-python3 crawler/scripts/daemon.py incremental     # 提交增量同步（--submissions-only）
-python3 crawler/scripts/daemon.py remind          # 赛前提醒检查（开始前向 QQ 群发提醒）
-python3 crawler/scripts/daemon.py install         # 注册开机自启（按 OS：systemd user / launchd / schtasks）
-python3 crawler/scripts/daemon.py install --system   # 仅 Linux：系统级服务（开机即启动、无需登录，需 sudo）
-python3 crawler/scripts/daemon.py install --xvfb     # 仅 Linux：服务用 xvfb-run 包裹（QOJ 非无头抓取，需装 xvfb）
-python3 crawler/scripts/daemon.py uninstall       # 注销开机自启
-python3 crawler/scripts/daemon.py uninstall --system # 仅 Linux：注销系统级服务（需 sudo）
-python3 crawler/scripts/daemon.py install-qqbot       # 注册 QQ 群机器人独立服务（见「快速开始 → QQ 群机器人」）
-python3 crawler/scripts/daemon.py uninstall-qqbot     # 注销 QQ 群机器人服务
-python3 crawler/scripts/daemon.py status          # 查看状态 / 日志
+python3 ta.py run                    # 主循环（前台运行；安装为服务后由系统拉起）
+python3 ta.py sync                   # 同步订阅：历史/过期立即爬，未来比赛写入闹钟
+python3 ta.py fire                   # 闹钟到点触发（无到期安静退出）
+python3 ta.py incremental            # 提交增量同步
+python3 ta.py remind                 # 赛前提醒检查（开始前向 QQ 群发提醒）
+python3 ta.py install                # 注册开机自启（按 OS：systemd user / launchd / schtasks）
+python3 ta.py install --system       # 仅 Linux：系统级服务（开机即启动、无需登录，需 sudo）
+python3 ta.py uninstall              # 注销开机自启
+python3 ta.py uninstall --system     # 仅 Linux：注销系统级服务（需 sudo）
+python3 ta.py install-qqbot          # 注册 QQ 群机器人独立服务
+python3 ta.py uninstall-qqbot        # 注销 QQ 群机器人服务
+python3 ta.py status                 # 查看状态 / 日志
 ```
+
+> Linux 上 `ta.py install` 会自动加 `--xvfb`（若检测到 `xvfb-run`），服务以非无头 Chrome + 虚拟显示运行。
 
 - **主循环调度**：`run` 按 `config.json` 的 `scheduled` 块调度任务（`fire` / `sync` / `incremental` / `remind`），睡眠/关机恢复后每个任务只补跑一次。
 - **开机自启**：`install` 按操作系统注册——Linux systemd user unit、macOS launchd、Windows schtasks（默认「登录时启动」，适合个人电脑）。
@@ -164,12 +165,7 @@ python3 crawler/scripts/daemon.py status          # 查看状态 / 日志
 
 **前置依赖**（自托管运行机器需全部具备）：
 
-1. **Python 3 + venv**（推荐）：已 clone 本仓库，然后
-   ```bash
-   python3 -m venv .venv
-   .venv/bin/pip install -r crawler/requirements.txt
-   ```
-   ⚠️ 后续所有 `daemon.py` 命令（尤其 `install`）都用 `.venv/bin/python` 执行——`install` 会把「执行 install 的 python 解释器」写进服务启动命令，若用系统 python3（可能缺 `dotenv`/`croniter`/`filelock`）注册，服务启动会因缺依赖失败。
+1. **Python 3 + venv**：已 clone 本仓库，然后运行 `python3 ta.py setup` 创建 `.venv` 并安装依赖。此后所有 `ta.py` 命令都会自动使用 `.venv` 的 Python（无需 `source`），`install` 也会把该解释器写进服务启动命令。
 2. **Chrome + Chromedriver**：见下节（Linux 仓库已带 `crawler/chrome-linux64/` 与 `crawler/chromedriver-linux64/`）。
 3. **pandoc**：HDU / NowCoder 题目 HTML→Markdown 转换必需（Linux `apt install pandoc` / macOS `brew install pandoc` / Windows winget）。
 4. **`.env` 凭据**：仓库根目录（QOJ 账号等；已被 gitignore，不会提交）。
@@ -177,7 +173,7 @@ python3 crawler/scripts/daemon.py status          # 查看状态 / 日志
 
 ### Chrome 环境准备（按平台）
 
-爬虫用 undetected_chromedriver 驱动无头 Chrome，驱动路径按平台自动解析（`CHROME_BINARY` / `CHROMEDRIVER_PATH` 环境变量可覆盖默认路径）：
+爬虫用 undetected_chromedriver 驱动 Chrome（**默认非无头**；headless 仅作显式调试兜底，不再作为默认入口），驱动路径按平台自动解析（`CHROME_BINARY` / `CHROMEDRIVER_PATH` 环境变量可覆盖默认路径）：
 
 | 平台 | Chrome | Chromedriver |
 |------|--------|--------------|
@@ -188,14 +184,14 @@ python3 crawler/scripts/daemon.py status          # 查看状态 / 日志
 - **Linux**：仓库已带 `crawler/chrome-linux64/` 与 `crawler/chromedriver-linux64/`，直接可用。
 - **Windows / macOS**：下载与 Chrome 大版本匹配的 chromedriver 放入对应目录，或直接用 `CHROME_BINARY` / `CHROMEDRIVER_PATH` 指向自备路径。
 - **版本匹配**：chromedriver 需与 Chrome 主版本一致（下载：<https://googlechromelabs.github.io/chrome-for-testing/>）。
-- **以 root 运行**（服务器 / 容器）：会自动加 `--no-sandbox` 与 `--disable-dev-shm-usage`（非 root 可用 `CHROME_NO_SANDBOX=1` 强制）；QOJ 仍需非无头：`xvfb-run -a env CHROME_HEADLESS=0 ...`，服务方式可用 `install --xvfb`。
+- **以 root 运行**（服务器 / 容器）：会自动加 `--no-sandbox` 与 `--disable-dev-shm-usage`（非 root 可用 `CHROME_NO_SANDBOX=1` 强制）；无桌面的 Linux 由 `ta.py` 自动用 `xvfb-run -a` 包裹（服务方式 `ta.py install` 也会自动带 `--xvfb`）。
 - HDU / NowCoder 题目 HTML→Markdown 依赖 **pandoc**（Linux `apt install pandoc` / macOS `brew install pandoc` / Windows winget）。
 
 ### 测试与验证
 
-- **爬虫单元测试**：`.venv/bin/python -m pytest crawler/tests`（纯逻辑，不启动浏览器）
+- **爬虫单元测试**：`python3 ta.py test`（纯逻辑，不启动浏览器）
 - **前端测试**：`pnpm test`（Vitest）+ `pnpm lint` + `pnpm exec tsc --noEmit`
-- **跨平台端到端测试**：`.venv/bin/python crawler/scripts/e2e_test.py check|unit|offline|live|service|events`——
+- **跨平台端到端测试**：`python3 ta.py e2e check|unit|offline|live|service|events`——
   在 `.e2e/` 隔离沙箱内验证「订阅 → 闹钟 → 抓取 → 复盘 → 推送」链路，不污染真实仓库、不向 GitHub 推送。
   完整步骤与睡眠 / 重启 / 断网等特殊情况见 [docs/e2e-testing.md](docs/e2e-testing.md)，发布流程见 [docs/release-checklist.md](docs/release-checklist.md)。
 
