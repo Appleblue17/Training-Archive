@@ -62,6 +62,7 @@ __pycache__/
 # crawler
 crawler/chrome-linux64
 crawler/chromedriver-linux64
+crawler/chrome-profile
 crawler/global.log.json
 crawler/new-contests.json
 crawler/alarms.json

@@ -85,14 +85,29 @@ class QOJCrawler(BaseCrawler):
     def login(self):
         username = os.getenv("QOJ_USERNAME")
         password = os.getenv("QOJ_PASSWORD")
-        if not username or not password:
+        if not username:
             self.log(
                 "fatal",
-                "Username or password not found in environment variables. Stopped.",
+                "Username not found in environment variables. Stopped.",
             )
             return
 
         self.username = username
+
+        # 持久化 Chrome profile 里已有登录态时直接复用：不再每次重走登录页。
+        # 登录页是 Cloudflare 挑战最重的位置，机器自动填表很容易被拦；手动登录
+        # （crawler/scripts/manual_login.py）一次后，后续任务都靠 Cookie 免登录。
+        if self.is_logged_in():
+            self.log("info", "Already logged in (persistent Chrome profile); reusing session.")
+            return
+        if not password:
+            self.log(
+                "fatal",
+                "Not logged in and QOJ_PASSWORD is not set. "
+                "Run crawler/scripts/manual_login.py to log in manually first.",
+            )
+            return
+
         self.try_login_with_password(username, password)
 
     def fetch_contests_get_contest_list(self):

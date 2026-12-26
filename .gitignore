@@ -71,6 +71,7 @@ contests/*/qq-share.txt
 /guild1.db-wal
 crawler/chrome-linux64
 crawler/chromedriver-linux64
+crawler/chrome-profile
 crawler/global.log.json
 crawler/last-update.json
 crawler/config.json

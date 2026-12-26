@@ -47,6 +47,29 @@ def _chrome_launch_args():
     return args
 
 
+def _chrome_profile_dir():
+    """持久化 Chrome 用户目录，让登录态跨进程保留（QOJ session / CF clearance）。
+
+    - CHROME_PROFILE_DIR 指定路径；设为 0/off/false/no/空 禁用（退回临时 profile）。
+    - 默认 crawler/chrome-profile（相对仓库根）；Chrome 自己创建目录。
+    - 手动登录脚本 crawler/scripts/manual_login.py 与 daemon 共用这个目录：
+      网页上人工过掉 Cloudflare 登录后，后续自动爬取直接复用 Cookie，不再重走登录页。
+    """
+    raw = os.environ.get("CHROME_PROFILE_DIR")
+    if raw is None:
+        raw = os.path.join("crawler", "chrome-profile")
+    value = str(raw).strip()
+    if value.lower() in ("0", "off", "false", "no", ""):
+        return None
+    return os.path.abspath(value)
+
+
+def _chromedriver_debug_port():
+    """CHROME_DEBUG_PORT -> CDP 调试端口（供 manual_login 做 SSH 隧道远程操作）。"""
+    value = (os.environ.get("CHROME_DEBUG_PORT") or "").strip()
+    return value or None
+
+
 def load_subscriptions_dir(subscriptions_dir, platform=None, log=None):
     """从 crawler/subscriptions/ 目录加载订阅配置（模块级，供爬虫与 alarm.py 共用）。
 
@@ -549,6 +572,15 @@ class BaseCrawler:
         driver_kwargs = {"options": options}
         if chromedriver_path:
             driver_kwargs["driver_executable_path"] = chromedriver_path
+        # 持久化 profile：Cookie / localStorage 跨次运行保留（手动登录的前提）。
+        profile_dir = _chrome_profile_dir()
+        if profile_dir:
+            os.makedirs(profile_dir, exist_ok=True)
+            driver_kwargs["user_data_dir"] = profile_dir
+        # 手动登录时开放 CDP 端口，经 SSH 隧道在本机 Chrome 里操作远程页面。
+        debug_port = _chromedriver_debug_port()
+        if debug_port:
+            options.add_argument(f"--remote-debugging-port={debug_port}")
         try:
             self.driver = uc.Chrome(**driver_kwargs)
             self.driver.set_page_load_timeout(30)

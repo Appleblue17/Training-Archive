@@ -101,6 +101,7 @@
 - 早于比赛开始时间的提交统一丢弃（跨赛季复用题目）；staged 中此类旧提交下次运行清除。
 - HDU / NowCoder 的 HTML→Markdown 依赖 **pandoc**（CI 安装 3.6.3；本地需自行安装）。
 - **QOJ 有 Cloudflare Turnstile**：headless Chrome 会被拦（登录页停在 "Just a moment..."）。本地/服务器可用虚拟显示跑非 headless：`xvfb-run -a env CHROME_HEADLESS=0 .venv/bin/python crawler/scripts/scheduled_task.py ...`（`CHROME_HEADLESS=0` 关闭 `--headless`；默认仍无头）。
+- **持久化登录 / 手动登录（QOJ 被 Cloudflare 拦住时）**：爬虫默认用 `crawler/chrome-profile` 作为 Chrome 用户目录，Cookie 跨运行保留（`CHROME_PROFILE_DIR=0` 可退回临时 profile）；`QOJCrawler.login()` 先检查是否已登录，已登录直接复用。需要人工过验证时在服务器跑 `xvfb-run -a .venv/bin/python3 crawler/scripts/manual_login.py qoj`：脚本用同一 profile 启动非无头 Chrome 并开放 `--remote-debugging-port=9222`，本机 `ssh -N -L 9222:127.0.0.1:9222 root@<服务器> -i <key>` 后，在 Chrome 打开 `chrome://inspect/#devices`，Configure 里加 `localhost:9222`，点远程页面 inspect 完成登录；脚本检测到登录成功自动退出。运行期间脚本占用 daemon 锁（定时任务自动跳过），登录态之后由 daemon 复用。
 - 爬虫驱动：CI 用 `browser-actions/setup-chrome` 并通过环境变量传路径；本地需准备 `crawler/chrome-linux64` 与 `crawler/chromedriver-linux64`。
 - `_get_extension_name()` 语言识别为启发式映射，未识别语言 fallback `.txt`。
 
