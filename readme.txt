@@ -9,7 +9,7 @@ b:I[18788,[],"AsyncMetadataOutlet"]
 e:I[61336,[],""]
 :HL["/Training-Archive/_next/static/media/cc27cf3ff100ea21-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
 :HL["/Training-Archive/_next/static/css/52ad6a3ee7515c8c.css","style"]
-0:{"P":null,"b":"EqrsXVnVufUey8uBnLONL","p":"/Training-Archive","c":["","readme"],"i":false,"f":[[["",{"children":["(main)",{"children":["readme",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Training-Archive/_next/static/css/52ad6a3ee7515c8c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"charSet":"UTF-8"}],["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","link",null,{"rel":"icon","type":"image/png","href":"https://appleblue17.github.io/Training-Archive/archive-bot.png"}]]}],["$","body",null,{"className":"__className_e3f162 antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"flex min-h-[50vh] flex-col items-center justify-center gap-4 p-8 text-center","children":[["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"m13.5 8.5-5 5","key":"1cs55j"}],["path",{"d":"m8.5 8.5 5 5","key":"a8mexj"}],["circle",{"cx":"11","cy":"11","r":"8","key":"4ej97u"}],["path",{"d":"m21 21-4.3-4.3","key":"1qie3q"}]],"className":"lucide-search-x size-10 text-gray-500","aria-hidden":true}],["$","h2",null,{"className":"text-lg font-semibold text-slate-100","children":"Page not found"}],["$","p",null,{"className":"max-w-md text-sm text-gray-400","children":"The page you are looking for does not exist or has been moved."}],["$","$L6",null,{"href":"/","children":"Back to contest list","className":"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/40 disabled:pointer-events-none disabled:opacity-50 bg-blue-700 text-white hover:bg-blue-600 h-9 px-4 py-2","ref":null}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"my-4","children":[["$","p",null,{"className":"mt-0 border-t border-gray-700 pt-4 text-center text-sm text-gray-400","children":["© 2025 Training Archive ·"," ",["$","a",null,{"href":"https://github.com/appleblue17/Training-Archive/","target":"_blank","rel":"noopener noreferrer","className":"hover:text-blue-300","children":[["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"M15 3h6v6","key":"1q9fwt"}],["path",{"d":"M10 14 21 3","key":"gplh6r"}],["path",{"d":"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6","key":"a6xqqp"}]],"className":"lucide-external-link mr-1 inline size-4"}],"GitHub"]}]," ","· MIT License"]}],["$","p",null,{"className":"mt-2 text-center text-sm text-gray-400","children":["Designed and developed by",["$","a",null,{"href":"https://github.com/Appleblue17","target":"_blank","rel":"noopener noreferrer","className":"px-1 text-blue-400 hover:text-blue-300","children":"Appleblue17"}]]}],["$","p",null,{"className":"mt-2 text-center text-xs text-gray-500","children":"Disclaimer: This project is for educational purposes only. Use at your own risk."}]]}]]}]]}]]}],{"children":["(main)",["$","$1","c",{"children":[null,"$L7"]}],{"children":["readme",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},[["$","div","l",{"className":"w-full space-y-6 p-8","role":"status","aria-label":"Loading","children":[["$","span",null,{"className":"sr-only","children":"Loading..."}],["$","div",null,{"className":"h-8 w-48 animate-pulse rounded bg-gray-800"}],["$","div",null,{"className":"space-y-3","children":[["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}],["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}],["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}]]}],["$","div",null,{"className":"flex gap-2","children":[["$","div",null,{"className":"h-9 w-24 animate-pulse rounded-md bg-gray-800"}],["$","div",null,{"className":"h-9 w-24 animate-pulse rounded-md bg-gray-800"}]]}]]}],[],[]],false],"$Ld",false]],"m":"$undefined","G":["$e",[]],"s":false,"S":true}
+0:{"P":null,"b":"ZM1wVK1LruaQ2WV7llQEX","p":"/Training-Archive","c":["","readme"],"i":false,"f":[[["",{"children":["(main)",{"children":["readme",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Training-Archive/_next/static/css/52ad6a3ee7515c8c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"charSet":"UTF-8"}],["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","link",null,{"rel":"icon","type":"image/png","href":"https://appleblue17.github.io/Training-Archive/archive-bot.png"}]]}],["$","body",null,{"className":"__className_e3f162 antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"flex min-h-[50vh] flex-col items-center justify-center gap-4 p-8 text-center","children":[["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"m13.5 8.5-5 5","key":"1cs55j"}],["path",{"d":"m8.5 8.5 5 5","key":"a8mexj"}],["circle",{"cx":"11","cy":"11","r":"8","key":"4ej97u"}],["path",{"d":"m21 21-4.3-4.3","key":"1qie3q"}]],"className":"lucide-search-x size-10 text-gray-500","aria-hidden":true}],["$","h2",null,{"className":"text-lg font-semibold text-slate-100","children":"Page not found"}],["$","p",null,{"className":"max-w-md text-sm text-gray-400","children":"The page you are looking for does not exist or has been moved."}],["$","$L6",null,{"href":"/","children":"Back to contest list","className":"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/40 disabled:pointer-events-none disabled:opacity-50 bg-blue-700 text-white hover:bg-blue-600 h-9 px-4 py-2","ref":null}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"my-4","children":[["$","p",null,{"className":"mt-0 border-t border-gray-700 pt-4 text-center text-sm text-gray-400","children":["© 2025 Training Archive ·"," ",["$","a",null,{"href":"https://github.com/appleblue17/Training-Archive/","target":"_blank","rel":"noopener noreferrer","className":"hover:text-blue-300","children":[["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"M15 3h6v6","key":"1q9fwt"}],["path",{"d":"M10 14 21 3","key":"gplh6r"}],["path",{"d":"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6","key":"a6xqqp"}]],"className":"lucide-external-link mr-1 inline size-4"}],"GitHub"]}]," ","· MIT License"]}],["$","p",null,{"className":"mt-2 text-center text-sm text-gray-400","children":["Designed and developed by",["$","a",null,{"href":"https://github.com/Appleblue17","target":"_blank","rel":"noopener noreferrer","className":"px-1 text-blue-400 hover:text-blue-300","children":"Appleblue17"}]]}],["$","p",null,{"className":"mt-2 text-center text-xs text-gray-500","children":"Disclaimer: This project is for educational purposes only. Use at your own risk."}]]}]]}]]}]]}],{"children":["(main)",["$","$1","c",{"children":[null,"$L7"]}],{"children":["readme",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L8",null,["$","$L9",null,{"children":["$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false]},null,false]},[["$","div","l",{"className":"w-full space-y-6 p-8","role":"status","aria-label":"Loading","children":[["$","span",null,{"className":"sr-only","children":"Loading..."}],["$","div",null,{"className":"h-8 w-48 animate-pulse rounded bg-gray-800"}],["$","div",null,{"className":"space-y-3","children":[["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}],["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}],["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}]]}],["$","div",null,{"className":"flex gap-2","children":[["$","div",null,{"className":"h-9 w-24 animate-pulse rounded-md bg-gray-800"}],["$","div",null,{"className":"h-9 w-24 animate-pulse rounded-md bg-gray-800"}]]}]]}],[],[]],false],"$Ld",false]],"m":"$undefined","G":["$e",[]],"s":false,"S":true}
 f:I[47945,[],"ViewportBoundary"]
 11:I[47945,[],"MetadataBoundary"]
 12:"$Sreact.suspense"
@@ -18,7 +18,7 @@ f:I[47945,[],"ViewportBoundary"]
 d:["$","$1","h",{"children":[null,[["$","$Lf",null,{"children":"$L10"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L11",null,{"children":["$","div",null,{"hidden":true,"children":["$","$12",null,{"fallback":null,"children":"$L13"}]}]}]]}]
 7:["$","div",null,{"className":"mt-4 flex w-full justify-center","children":["$","div",null,{"className":"relative mx-auto w-3/5 min-w-[64rem] px-4","children":[["$","header",null,{"className":"relative w-full rounded-lg py-4 text-slate-300","children":[["$","$L14",null,{"src":"https://appleblue17.github.io/Training-Archive/archive-bot.png","alt":"","width":60,"height":60,"className":"absolute -left-14 top-1/2 h-10 w-10 -translate-y-1/2 select-none","unoptimized":true,"priority":true}],["$","h1",null,{"className":"text-3xl font-semibold tracking-wide","children":"Training Archive"}]]}],["$","$L15",null,{}],["$","main",null,{"className":"my-4","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]
 16:I[97036,["986","static/chunks/app/(main)/readme/page-9b1ac632db3d1d8e.js"],"default"]
-17:T4507,# Training Archive
+17:T437e,# Training Archive
 
 算法竞赛训练归档站：自动抓取 QOJ / HDU / NowCoder 的参赛提交与题目，归档为静态站点，便于回溯自己的训练记录与解题代码。
 
@@ -75,32 +75,32 @@ pnpm lint       # 代码检查
 
 ### 爬虫
 
+统一入口是根目录的 `ta.py`（自动使用项目内 `.venv`，自动走非无头 Chrome）。
+
 ```bash
-pip install -r crawler/requirements.txt
+# 1. 初始化：创建 .venv 并安装依赖（Chrome/Chromedriver 见下节）
+python3 ta.py setup
 
-# 爬虫单元测试（纯逻辑，不启动 Chrome；需先安装 requirements-dev.txt）
-pip install -r crawler/requirements-dev.txt
-python3 -m pytest crawler/tests
+# 2. 常用命令
+python3 ta.py run          # 守护进程主循环（前台）
+python3 ta.py sync         # 同步订阅：历史/过期立即爬，未来写入闹钟
+python3 ta.py incremental  # 提交增量同步
+python3 ta.py fire         # 闹钟到点触发
+python3 ta.py remind       # 赛前提醒检查
+python3 ta.py status       # 查看状态 / 日志概览
+python3 ta.py log 100      # 查看最近 100 行 daemon 日志
+python3 ta.py login qoj    # 登录页被 Cloudflare 拦时手动登录（非无头，自动 xvfb）
 
-# 默认模式：抓订阅比赛 + 全量增量提交（手动/临时）
-python3 crawler/scripts/scheduled_task.py
-# 只查订阅/新建比赛（有新建才回填其提交；高频触发推荐）
-python3 crawler/scripts/scheduled_task.py --contests-only
-# 只抓指定订阅链接（闹钟 fire / sync 补抓用）
-python3 crawler/scripts/scheduled_task.py --contests-only --links "https://qoj.ac/contest/123"
-# 提交增量模式（每日增量提交同步）
-python3 crawler/scripts/scheduled_task.py --submissions-only
-# 复盘报告（--links 按订阅链接反查生成，报告条件 = 订阅填了 end_time；--from-crawl 只对本次爬取新建的比赛生成）
-python3 crawler/scripts/report.py --links "https://qoj.ac/contest/123,https://qoj.ac/contest/456"
-python3 crawler/scripts/report.py --from-crawl
-python3 crawler/scripts/report.py --from-crawl --links "https://qoj.ac/contest/123"
-# 补生成：扫描所有缺报告的已结束比赛，或只生成指定比赛
-python3 crawler/scripts/report.py
-python3 crawler/scripts/report.py "contests/2026-08-01 xxx"
-# QQ 群分享（可选，config.json 的 ai_tasks.share.enabled 开启后 daemon 自动调用；NapCat 配置见 crawler/config.example.json 的 qq 块）
-python3 crawler/scripts/qq_share.py --links "https://qoj.ac/contest/123,https://qoj.ac/contest/456"
-python3 crawler/scripts/qq_share.py "contests/2026-08-01 xxx"
+# 3. 其他入口（参数原样透传给 crawler/scripts/ 下对应脚本）
+python3 ta.py task --contests-only --links "https://qoj.ac/contest/123"   # scheduled_task.py
+python3 ta.py report --links "https://qoj.ac/contest/123"                 # report.py
+python3 ta.py qq-share --links "https://qoj.ac/contest/123"               # qq_share.py
+python3 ta.py qq-bot run                                                  # qq_bot.py
+python3 ta.py test                                                        # 爬虫单元测试（先 ta.py setup --dev）
+python3 ta.py e2e offline                                                 # 端到端测试（check|unit|offline|live|service|events）
 ```
+
+`ta.py` 自动完成：使用项目根目录 `.venv` 的 Python（无需手动 activate）、强制 Chrome 非无头（Linux 无 `DISPLAY` 时自动用 `xvfb-run -a` 包裹）、把命令转发到对应脚本。手动登录说明见 [docs/notes.md](docs/notes.md)。
 
 爬虫会生成 `contests/` 数据目录与各平台日志文件（均已被 `.gitignore` 忽略）。
 
@@ -119,14 +119,14 @@ python3 crawler/scripts/qq_share.py "contests/2026-08-01 xxx"
 
 ```bash
 # 前台常驻轮询（调试用）
-python3 crawler/scripts/qq_bot.py run
+python3 ta.py qq-bot run
 # 拉取一次消息并处理（调试用）
-python3 crawler/scripts/qq_bot.py once
+python3 ta.py qq-bot once
 
 # 注册为独立自启服务（可单独管理，与 daemon 互不影响）
-python3 crawler/scripts/daemon.py install-qqbot
-sudo .venv/bin/python crawler/scripts/daemon.py install-qqbot --system   # 仅 Linux：系统级服务（开机即启动，需 sudo）
-python3 crawler/scripts/daemon.py uninstall-qqbot                        # 注销服务
+python3 ta.py install-qqbot
+sudo python3 ta.py install-qqbot --system   # 仅 Linux：系统级服务（开机即启动，需 sudo）
+python3 ta.py uninstall-qqbot               # 注销服务
 ```
 
 **指令列表**（须在群里 **@机器人** 才生效；`/status` 也可用自然语言，如「@机器人 状态」）：
@@ -156,20 +156,21 @@ python3 crawler/scripts/daemon.py uninstall-qqbot                        # 注�
 提供跨平台守护进程 `crawler/scripts/daemon.py`（完整流程：pull → 爬取 → 报告 → 清理 → 提交推送）：
 
 ```bash
-python3 crawler/scripts/daemon.py run             # 主循环（前台运行；安装为服务后由系统拉起）
-python3 crawler/scripts/daemon.py sync            # 同步订阅：历史/过期立即爬，未来比赛写入闹钟
-python3 crawler/scripts/daemon.py fire            # 闹钟到点触发（无到期安静退出）
-python3 crawler/scripts/daemon.py incremental     # 提交增量同步（--submissions-only）
-python3 crawler/scripts/daemon.py remind          # 赛前提醒检查（开始前向 QQ 群发提醒）
-python3 crawler/scripts/daemon.py install         # 注册开机自启（按 OS：systemd user / launchd / schtasks）
-python3 crawler/scripts/daemon.py install --system   # 仅 Linux：系统级服务（开机即启动、无需登录，需 sudo）
-python3 crawler/scripts/daemon.py install --xvfb     # 仅 Linux：服务用 xvfb-run 包裹（QOJ 非无头抓取，需装 xvfb）
-python3 crawler/scripts/daemon.py uninstall       # 注销开机自启
-python3 crawler/scripts/daemon.py uninstall --system # 仅 Linux：注销系统级服务（需 sudo）
-python3 crawler/scripts/daemon.py install-qqbot       # 注册 QQ 群机器人独立服务（见「快速开始 → QQ 群机器人」）
-python3 crawler/scripts/daemon.py uninstall-qqbot     # 注销 QQ 群机器人服务
-python3 crawler/scripts/daemon.py status          # 查看状态 / 日志
+python3 ta.py run                    # 主循环（前台运行；安装为服务后由系统拉起）
+python3 ta.py sync                   # 同步订阅：历史/过期立即爬，未来比赛写入闹钟
+python3 ta.py fire                   # 闹钟到点触发（无到期安静退出）
+python3 ta.py incremental            # 提交增量同步
+python3 ta.py remind                 # 赛前提醒检查（开始前向 QQ 群发提醒）
+python3 ta.py install                # 注册开机自启（按 OS：systemd user / launchd / schtasks）
+python3 ta.py install --system       # 仅 Linux：系统级服务（开机即启动、无需登录，需 sudo）
+python3 ta.py uninstall              # 注销开机自启
+python3 ta.py uninstall --system     # 仅 Linux：注销系统级服务（需 sudo）
+python3 ta.py install-qqbot          # 注册 QQ 群机器人独立服务
+python3 ta.py uninstall-qqbot        # 注销 QQ 群机器人服务
+python3 ta.py status                 # 查看状态 / 日志
 ```
+
+> Linux 上 `ta.py install` 会自动加 `--xvfb`（若检测到 `xvfb-run`），服务以非无头 Chrome + 虚拟显示运行。
 
 - **主循环调度**：`run` 按 `config.json` 的 `scheduled` 块调度任务（`fire` / `sync` / `incremental` / `remind`），睡眠/关机恢复后每个任务只补跑一次。
 - **开机自启**：`install` 按操作系统注册——Linux systemd user unit、macOS launchd、Windows schtasks（默认「登录时启动」，适合个人电脑）。
@@ -184,12 +185,7 @@ python3 crawler/scripts/daemon.py status          # 查看状态 / 日志
 
 **前置依赖**（自托管运行机器需全部具备）：
 
-1. **Python 3 + venv**（推荐）：已 clone 本仓库，然后
-   ```bash
-   python3 -m venv .venv
-   .venv/bin/pip install -r crawler/requirements.txt
-   ```
-   ⚠️ 后续所有 `daemon.py` 命令（尤其 `install`）都用 `.venv/bin/python` 执行——`install` 会把「执行 install 的 python 解释器」写进服务启动命令，若用系统 python3（可能缺 `dotenv`/`croniter`/`filelock`）注册，服务启动会因缺依赖失败。
+1. **Python 3 + venv**：已 clone 本仓库，然后运行 `python3 ta.py setup` 创建 `.venv` 并安装依赖。此后所有 `ta.py` 命令都会自动使用 `.venv` 的 Python（无需 `source`），`install` 也会把该解释器写进服务启动命令。
 2. **Chrome + Chromedriver**：见下节（Linux 仓库已带 `crawler/chrome-linux64/` 与 `crawler/chromedriver-linux64/`）。
 3. **pandoc**：HDU / NowCoder 题目 HTML→Markdown 转换必需（Linux `apt install pandoc` / macOS `brew install pandoc` / Windows winget）。
 4. **`.env` 凭据**：仓库根目录（QOJ 账号等；已被 gitignore，不会提交）。
@@ -197,7 +193,7 @@ python3 crawler/scripts/daemon.py status          # 查看状态 / 日志
 
 ### Chrome 环境准备（按平台）
 
-爬虫用 undetected_chromedriver 驱动无头 Chrome，驱动路径按平台自动解析（`CHROME_BINARY` / `CHROMEDRIVER_PATH` 环境变量可覆盖默认路径）：
+爬虫用 undetected_chromedriver 驱动 Chrome（**默认非无头**；headless 仅作显式调试兜底，不再作为默认入口），驱动路径按平台自动解析（`CHROME_BINARY` / `CHROMEDRIVER_PATH` 环境变量可覆盖默认路径）：
 
 | 平台 | Chrome | Chromedriver |
 |------|--------|--------------|
@@ -208,14 +204,14 @@ python3 crawler/scripts/daemon.py status          # 查看状态 / 日志
 - **Linux**：仓库已带 `crawler/chrome-linux64/` 与 `crawler/chromedriver-linux64/`，直接可用。
 - **Windows / macOS**：下载与 Chrome 大版本匹配的 chromedriver 放入对应目录，或直接用 `CHROME_BINARY` / `CHROMEDRIVER_PATH` 指向自备路径。
 - **版本匹配**：chromedriver 需与 Chrome 主版本一致（下载：<https://googlechromelabs.github.io/chrome-for-testing/>）。
-- **以 root 运行**（服务器 / 容器）：会自动加 `--no-sandbox` 与 `--disable-dev-shm-usage`（非 root 可用 `CHROME_NO_SANDBOX=1` 强制）；QOJ 仍需非无头：`xvfb-run -a env CHROME_HEADLESS=0 ...`，服务方式可用 `install --xvfb`。
+- **以 root 运行**（服务器 / 容器）：会自动加 `--no-sandbox` 与 `--disable-dev-shm-usage`（非 root 可用 `CHROME_NO_SANDBOX=1` 强制）；无桌面的 Linux 由 `ta.py` 自动用 `xvfb-run -a` 包裹（服务方式 `ta.py install` 也会自动带 `--xvfb`）。
 - HDU / NowCoder 题目 HTML→Markdown 依赖 **pandoc**（Linux `apt install pandoc` / macOS `brew install pandoc` / Windows winget）。
 
 ### 测试与验证
 
-- **爬虫单元测试**：`.venv/bin/python -m pytest crawler/tests`（纯逻辑，不启动浏览器）
+- **爬虫单元测试**：`python3 ta.py test`（纯逻辑，不启动浏览器）
 - **前端测试**：`pnpm test`（Vitest）+ `pnpm lint` + `pnpm exec tsc --noEmit`
-- **跨平台端到端测试**：`.venv/bin/python crawler/scripts/e2e_test.py check|unit|offline|live|service|events`——
+- **跨平台端到端测试**：`python3 ta.py e2e check|unit|offline|live|service|events`——
   在 `.e2e/` 隔离沙箱内验证「订阅 → 闹钟 → 抓取 → 复盘 → 推送」链路，不污染真实仓库、不向 GitHub 推送。
   完整步骤与睡眠 / 重启 / 断网等特殊情况见 [docs/e2e-testing.md](docs/e2e-testing.md)，发布流程见 [docs/release-checklist.md](docs/release-checklist.md)。
 
@@ -272,7 +268,7 @@ RESOURCE_PASSWORD=your-password
 [MIT](LICENSE) © Appleblue17
 
 本项目仅用于学习与个人归档用途。
-18:T5e9d,
+18:T5ebe,
 <h1>Training Archive</h1>
 <p>算法竞赛训练归档站：自动抓取 QOJ / HDU / NowCoder 的参赛提交与题目，归档为静态站点，便于回溯自己的训练记录与解题代码。</p>
 <p>在线访问：<a href="https://appleblue17.github.io/Training-Archive/">https://appleblue17.github.io/Training-Archive/</a></p>
@@ -341,31 +337,29 @@ pnpm lint       <span class="hljs-comment"># 代码检查</span>
   <p>生产构建时会将 <code>contests/</code> 复制到 <code>public/contests/</code> 后静态导出（见 <code>deploy.yml</code>）。</p>
 </blockquote>
 <h3>爬虫</h3>
-<pre><code class="hljs language-bash">pip install -r crawler/requirements.txt
+<p>统一入口是根目录的 <code>ta.py</code>（自动使用项目内 <code>.venv</code>，自动走非无头 Chrome）。</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 初始化：创建 .venv 并安装依赖（Chrome/Chromedriver 见下节）</span>
+python3 ta.py setup
 
-<span class="hljs-comment"># 爬虫单元测试（纯逻辑，不启动 Chrome；需先安装 requirements-dev.txt）</span>
-pip install -r crawler/requirements-dev.txt
-python3 -m pytest crawler/tests
+<span class="hljs-comment"># 2. 常用命令</span>
+python3 ta.py run          <span class="hljs-comment"># 守护进程主循环（前台）</span>
+python3 ta.py <span class="hljs-built_in">sync</span>         <span class="hljs-comment"># 同步订阅：历史/过期立即爬，未来写入闹钟</span>
+python3 ta.py incremental  <span class="hljs-comment"># 提交增量同步</span>
+python3 ta.py fire         <span class="hljs-comment"># 闹钟到点触发</span>
+python3 ta.py remind       <span class="hljs-comment"># 赛前提醒检查</span>
+python3 ta.py status       <span class="hljs-comment"># 查看状态 / 日志概览</span>
+python3 ta.py <span class="hljs-built_in">log</span> 100      <span class="hljs-comment"># 查看最近 100 行 daemon 日志</span>
+python3 ta.py login qoj    <span class="hljs-comment"># 登录页被 Cloudflare 拦时手动登录（非无头，自动 xvfb）</span>
 
-<span class="hljs-comment"># 默认模式：抓订阅比赛 + 全量增量提交（手动/临时）</span>
-python3 crawler/scripts/scheduled_task.py
-<span class="hljs-comment"># 只查订阅/新建比赛（有新建才回填其提交；高频触发推荐）</span>
-python3 crawler/scripts/scheduled_task.py --contests-only
-<span class="hljs-comment"># 只抓指定订阅链接（闹钟 fire / sync 补抓用）</span>
-python3 crawler/scripts/scheduled_task.py --contests-only --links <span class="hljs-string">"https://qoj.ac/contest/123"</span>
-<span class="hljs-comment"># 提交增量模式（每日增量提交同步）</span>
-python3 crawler/scripts/scheduled_task.py --submissions-only
-<span class="hljs-comment"># 复盘报告（--links 按订阅链接反查生成，报告条件 = 订阅填了 end_time；--from-crawl 只对本次爬取新建的比赛生成）</span>
-python3 crawler/scripts/report.py --links <span class="hljs-string">"https://qoj.ac/contest/123,https://qoj.ac/contest/456"</span>
-python3 crawler/scripts/report.py --from-crawl
-python3 crawler/scripts/report.py --from-crawl --links <span class="hljs-string">"https://qoj.ac/contest/123"</span>
-<span class="hljs-comment"># 补生成：扫描所有缺报告的已结束比赛，或只生成指定比赛</span>
-python3 crawler/scripts/report.py
-python3 crawler/scripts/report.py <span class="hljs-string">"contests/2026-08-01 xxx"</span>
-<span class="hljs-comment"># QQ 群分享（可选，config.json 的 ai_tasks.share.enabled 开启后 daemon 自动调用；NapCat 配置见 crawler/config.example.json 的 qq 块）</span>
-python3 crawler/scripts/qq_share.py --links <span class="hljs-string">"https://qoj.ac/contest/123,https://qoj.ac/contest/456"</span>
-python3 crawler/scripts/qq_share.py <span class="hljs-string">"contests/2026-08-01 xxx"</span>
+<span class="hljs-comment"># 3. 其他入口（参数原样透传给 crawler/scripts/ 下对应脚本）</span>
+python3 ta.py task --contests-only --links <span class="hljs-string">"https://qoj.ac/contest/123"</span>   <span class="hljs-comment"># scheduled_task.py</span>
+python3 ta.py report --links <span class="hljs-string">"https://qoj.ac/contest/123"</span>                 <span class="hljs-comment"># report.py</span>
+python3 ta.py qq-share --links <span class="hljs-string">"https://qoj.ac/contest/123"</span>               <span class="hljs-comment"># qq_share.py</span>
+python3 ta.py qq-bot run                                                  <span class="hljs-comment"># qq_bot.py</span>
+python3 ta.py <span class="hljs-built_in">test</span>                                                        <span class="hljs-comment"># 爬虫单元测试（先 ta.py setup --dev）</span>
+python3 ta.py e2e offline                                                 <span class="hljs-comment"># 端到端测试（check|unit|offline|live|service|events）</span>
 </code></pre>
+<p><code>ta.py</code> 自动完成：使用项目根目录 <code>.venv</code> 的 Python（无需手动 activate）、强制 Chrome 非无头（Linux 无 <code>DISPLAY</code> 时自动用 <code>xvfb-run -a</code> 包裹）、把命令转发到对应脚本。手动登录说明见 <a href="docs/notes.md">docs/notes.md</a>。</p>
 <p>爬虫会生成 <code>contests/</code> 数据目录与各平台日志文件（均已被 <code>.gitignore</code> 忽略）。</p>
 <h3>QQ 群机器人（可选）</h3>
 <p><code>crawler/scripts/qq_bot.py</code> 是常驻 QQ 群机器人：在群里 <strong>@机器人</strong> 发指令，即可查询 daemon 运行状态、即将开始的比赛、闹钟概览、已归档比赛与复盘状态。它轮询 NapCat 的群消息记录增量拉取（无需修改 NapCat 的上报配置），默认每 3 秒一次。</p>
@@ -381,14 +375,14 @@ python3 crawler/scripts/qq_share.py <span class="hljs-string">"contests/2026-08-
 </ol>
 <p><strong>运行</strong>：</p>
 <pre><code class="hljs language-bash"><span class="hljs-comment"># 前台常驻轮询（调试用）</span>
-python3 crawler/scripts/qq_bot.py run
+python3 ta.py qq-bot run
 <span class="hljs-comment"># 拉取一次消息并处理（调试用）</span>
-python3 crawler/scripts/qq_bot.py once
+python3 ta.py qq-bot once
 
 <span class="hljs-comment"># 注册为独立自启服务（可单独管理，与 daemon 互不影响）</span>
-python3 crawler/scripts/daemon.py install-qqbot
-<span class="hljs-built_in">sudo</span> .venv/bin/python crawler/scripts/daemon.py install-qqbot --system   <span class="hljs-comment"># 仅 Linux：系统级服务（开机即启动，需 sudo）</span>
-python3 crawler/scripts/daemon.py uninstall-qqbot                        <span class="hljs-comment"># 注销服务</span>
+python3 ta.py install-qqbot
+<span class="hljs-built_in">sudo</span> python3 ta.py install-qqbot --system   <span class="hljs-comment"># 仅 Linux：系统级服务（开机即启动，需 sudo）</span>
+python3 ta.py uninstall-qqbot               <span class="hljs-comment"># 注销服务</span>
 </code></pre>
 <p><strong>指令列表</strong>（须在群里 <strong>@机器人</strong> 才生效；<code>/status</code> 也可用自然语言，如「@机器人 状态」）：</p>
 <table>
@@ -455,20 +449,22 @@ python3 crawler/scripts/daemon.py uninstall-qqbot                        <span c
 <p>静态版（v0.3.0 起）统一为<strong>一种部署方式</strong>：自托管脚本运行爬虫，产物 push 回 <code>deploy</code> 分支，由 GitHub Actions 的 <code>deploy.yml</code> 自动构建并部署到 GitHub Pages。动态版（v0.4.0）规划中，详见 <a href="docs/roadmap.md">docs/roadmap.md</a> §1.1。</p>
 <h3>部署（唯一方式）：跨平台守护进程 + GitHub Pages</h3>
 <p>提供跨平台守护进程 <code>crawler/scripts/daemon.py</code>（完整流程：pull → 爬取 → 报告 → 清理 → 提交推送）：</p>
-<pre><code class="hljs language-bash">python3 crawler/scripts/daemon.py run             <span class="hljs-comment"># 主循环（前台运行；安装为服务后由系统拉起）</span>
-python3 crawler/scripts/daemon.py <span class="hljs-built_in">sync</span>            <span class="hljs-comment"># 同步订阅：历史/过期立即爬，未来比赛写入闹钟</span>
-python3 crawler/scripts/daemon.py fire            <span class="hljs-comment"># 闹钟到点触发（无到期安静退出）</span>
-python3 crawler/scripts/daemon.py incremental     <span class="hljs-comment"># 提交增量同步（--submissions-only）</span>
-python3 crawler/scripts/daemon.py remind          <span class="hljs-comment"># 赛前提醒检查（开始前向 QQ 群发提醒）</span>
-python3 crawler/scripts/daemon.py install         <span class="hljs-comment"># 注册开机自启（按 OS：systemd user / launchd / schtasks）</span>
-python3 crawler/scripts/daemon.py install --system   <span class="hljs-comment"># 仅 Linux：系统级服务（开机即启动、无需登录，需 sudo）</span>
-python3 crawler/scripts/daemon.py install --xvfb     <span class="hljs-comment"># 仅 Linux：服务用 xvfb-run 包裹（QOJ 非无头抓取，需装 xvfb）</span>
-python3 crawler/scripts/daemon.py uninstall       <span class="hljs-comment"># 注销开机自启</span>
-python3 crawler/scripts/daemon.py uninstall --system <span class="hljs-comment"># 仅 Linux：注销系统级服务（需 sudo）</span>
-python3 crawler/scripts/daemon.py install-qqbot       <span class="hljs-comment"># 注册 QQ 群机器人独立服务（见「快速开始 → QQ 群机器人」）</span>
-python3 crawler/scripts/daemon.py uninstall-qqbot     <span class="hljs-comment"># 注销 QQ 群机器人服务</span>
-python3 crawler/scripts/daemon.py status          <span class="hljs-comment"># 查看状态 / 日志</span>
+<pre><code class="hljs language-bash">python3 ta.py run                    <span class="hljs-comment"># 主循环（前台运行；安装为服务后由系统拉起）</span>
+python3 ta.py <span class="hljs-built_in">sync</span>                   <span class="hljs-comment"># 同步订阅：历史/过期立即爬，未来比赛写入闹钟</span>
+python3 ta.py fire                   <span class="hljs-comment"># 闹钟到点触发（无到期安静退出）</span>
+python3 ta.py incremental            <span class="hljs-comment"># 提交增量同步</span>
+python3 ta.py remind                 <span class="hljs-comment"># 赛前提醒检查（开始前向 QQ 群发提醒）</span>
+python3 ta.py install                <span class="hljs-comment"># 注册开机自启（按 OS：systemd user / launchd / schtasks）</span>
+python3 ta.py install --system       <span class="hljs-comment"># 仅 Linux：系统级服务（开机即启动、无需登录，需 sudo）</span>
+python3 ta.py uninstall              <span class="hljs-comment"># 注销开机自启</span>
+python3 ta.py uninstall --system     <span class="hljs-comment"># 仅 Linux：注销系统级服务（需 sudo）</span>
+python3 ta.py install-qqbot          <span class="hljs-comment"># 注册 QQ 群机器人独立服务</span>
+python3 ta.py uninstall-qqbot        <span class="hljs-comment"># 注销 QQ 群机器人服务</span>
+python3 ta.py status                 <span class="hljs-comment"># 查看状态 / 日志</span>
 </code></pre>
+<blockquote>
+  <p>Linux 上 <code>ta.py install</code> 会自动加 <code>--xvfb</code>（若检测到 <code>xvfb-run</code>），服务以非无头 Chrome + 虚拟显示运行。</p>
+</blockquote>
 <ul>
   <li><strong>主循环调度</strong>：<code>run</code> 按 <code>config.json</code> 的 <code>scheduled</code> 块调度任务（<code>fire</code> / <code>sync</code> / <code>incremental</code> / <code>remind</code>），睡眠/关机恢复后每个任务只补跑一次。</li>
   <li><strong>开机自启</strong>：<code>install</code> 按操作系统注册——Linux systemd user unit、macOS launchd、Windows schtasks（默认「登录时启动」，适合个人电脑）。</li>
@@ -481,18 +477,14 @@ python3 crawler/scripts/daemon.py status          <span class="hljs-comment"># �
 <p><strong>赛前提醒</strong>：闹钟内的未来比赛，开始前自动在 QQ 群发提醒（可填 <code>start_time</code> 指定开始时间，未填按 <code>end_time</code> 推算）。详见 <a href="docs/architecture.md">docs/architecture.md</a> §4.6。</p>
 <p><strong>前置依赖</strong>（自托管运行机器需全部具备）：</p>
 <ol>
-  <li><strong>Python 3 + venv</strong>（推荐）：已 clone 本仓库，然后
-    <pre><code class="hljs language-bash">python3 -m venv .venv
-.venv/bin/pip install -r crawler/requirements.txt
-</code></pre>⚠️ 后续所有 <code>daemon.py</code> 命令（尤其 <code>install</code>）都用 <code>.venv/bin/python</code> 执行——<code>install</code> 会把「执行 install 的 python 解释器」写进服务启动命令，若用系统 python3（可能缺 <code>dotenv</code>/<code>croniter</code>/<code>filelock</code>）注册，服务启动会因缺依赖失败。
-  </li>
+  <li><strong>Python 3 + venv</strong>：已 clone 本仓库，然后运行 <code>python3 ta.py setup</code> 创建 <code>.venv</code> 并安装依赖。此后所有 <code>ta.py</code> 命令都会自动使用 <code>.venv</code> 的 Python（无需 <code>source</code>），<code>install</code> 也会把该解释器写进服务启动命令。</li>
   <li><strong>Chrome + Chromedriver</strong>：见下节（Linux 仓库已带 <code>crawler/chrome-linux64/</code> 与 <code>crawler/chromedriver-linux64/</code>）。</li>
   <li><strong>pandoc</strong>：HDU / NowCoder 题目 HTML→Markdown 转换必需（Linux <code>apt install pandoc</code> / macOS <code>brew install pandoc</code> / Windows winget）。</li>
   <li><strong><code>.env</code> 凭据</strong>：仓库根目录（QOJ 账号等；已被 gitignore，不会提交）。</li>
   <li><strong>git push 凭据</strong>：SSH key 或 token，对 <code>deploy</code> 分支有写权限（daemon 启动后会自动 checkout <code>deploy</code> 分支并 pull，检测到竞赛变化后 push）。</li>
 </ol>
 <h3>Chrome 环境准备（按平台）</h3>
-<p>爬虫用 undetected_chromedriver 驱动无头 Chrome，驱动路径按平台自动解析（<code>CHROME_BINARY</code> / <code>CHROMEDRIVER_PATH</code> 环境变量可覆盖默认路径）：</p>
+<p>爬虫用 undetected_chromedriver 驱动 Chrome（<strong>默认非无头</strong>；headless 仅作显式调试兜底，不再作为默认入口），驱动路径按平台自动解析（<code>CHROME_BINARY</code> / <code>CHROMEDRIVER_PATH</code> 环境变量可覆盖默认路径）：</p>
 <table>
   <thead>
     <tr>
@@ -523,15 +515,15 @@ python3 crawler/scripts/daemon.py status          <span class="hljs-comment"># �
   <li><strong>Linux</strong>：仓库已带 <code>crawler/chrome-linux64/</code> 与 <code>crawler/chromedriver-linux64/</code>，直接可用。</li>
   <li><strong>Windows / macOS</strong>：下载与 Chrome 大版本匹配的 chromedriver 放入对应目录，或直接用 <code>CHROME_BINARY</code> / <code>CHROMEDRIVER_PATH</code> 指向自备路径。</li>
   <li><strong>版本匹配</strong>：chromedriver 需与 Chrome 主版本一致（下载：<a href="https://googlechromelabs.github.io/chrome-for-testing/">https://googlechromelabs.github.io/chrome-for-testing/</a>）。</li>
-  <li><strong>以 root 运行</strong>（服务器 / 容器）：会自动加 <code>--no-sandbox</code> 与 <code>--disable-dev-shm-usage</code>（非 root 可用 <code>CHROME_NO_SANDBOX=1</code> 强制）；QOJ 仍需非无头：<code>xvfb-run -a env CHROME_HEADLESS=0 ...</code>，服务方式可用 <code>install --xvfb</code>。</li>
+  <li><strong>以 root 运行</strong>（服务器 / 容器）：会自动加 <code>--no-sandbox</code> 与 <code>--disable-dev-shm-usage</code>（非 root 可用 <code>CHROME_NO_SANDBOX=1</code> 强制）；无桌面的 Linux 由 <code>ta.py</code> 自动用 <code>xvfb-run -a</code> 包裹（服务方式 <code>ta.py install</code> 也会自动带 <code>--xvfb</code>）。</li>
   <li>HDU / NowCoder 题目 HTML→Markdown 依赖 <strong>pandoc</strong>（Linux <code>apt install pandoc</code> / macOS <code>brew install pandoc</code> / Windows winget）。</li>
 </ul>
 <h3>测试与验证</h3>
 <ul>
-  <li><strong>爬虫单元测试</strong>：<code>.venv/bin/python -m pytest crawler/tests</code>（纯逻辑，不启动浏览器）</li>
+  <li><strong>爬虫单元测试</strong>：<code>python3 ta.py test</code>（纯逻辑，不启动浏览器）</li>
   <li><strong>前端测试</strong>：<code>pnpm test</code>（Vitest）+ <code>pnpm lint</code> + <code>pnpm exec tsc --noEmit</code></li>
   <li>
-    <strong>跨平台端到端测试</strong>：<code>.venv/bin/python crawler/scripts/e2e_test.py check|unit|offline|live|service|events</code>——
+    <strong>跨平台端到端测试</strong>：<code>python3 ta.py e2e check|unit|offline|live|service|events</code>——
     在 <code>.e2e/</code> 隔离沙箱内验证「订阅 → 闹钟 → 抓取 → 复盘 → 推送」链路，不污染真实仓库、不向 GitHub 推送。
     完整步骤与睡眠 / 重启 / 断网等特殊情况见 <a href="docs/e2e-testing.md">docs/e2e-testing.md</a>，发布流程见 <a href="docs/release-checklist.md">docs/release-checklist.md</a>。
   </li>

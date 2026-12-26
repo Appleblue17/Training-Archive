@@ -1,0 +1,506 @@
+1:"$Sreact.fragment"
+2:I[86940,[],""]
+3:I[19564,["726","static/chunks/726-40fa02ec163cacf3.js","39","static/chunks/app/error-abfd7c97f79fe3fa.js"],"default"]
+4:I[52682,[],""]
+5:I[69652,["672","static/chunks/672-3fcef371aa1a9560.js","337","static/chunks/337-209c8b312020ab55.js","494","static/chunks/494-91caef3d2b8f2aee.js","41","static/chunks/app/view/contests/%5Bcontest%5D/problems/%5Bproblem%5D/submissions/%5Bfile%5D/page-4e0982375720c399.js"],"default"]
+6:I[82173,["672","static/chunks/672-3fcef371aa1a9560.js","337","static/chunks/337-209c8b312020ab55.js","494","static/chunks/494-91caef3d2b8f2aee.js","41","static/chunks/app/view/contests/%5Bcontest%5D/problems/%5Bproblem%5D/submissions/%5Bfile%5D/page-4e0982375720c399.js"],""]
+10:I[61336,[],""]
+:HL["/Training-Archive/_next/static/media/cc27cf3ff100ea21-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/Training-Archive/_next/static/css/52ad6a3ee7515c8c.css","style"]
+0:{"P":null,"b":"ZM1wVK1LruaQ2WV7llQEX","p":"/Training-Archive","c":["","view","contests","2026-10-20%20%E7%AC%AC%E5%8D%81%E4%BA%8C%E5%B1%8A%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%AB%9E%E8%B5%9B%20%E9%95%BF%E6%98%A5%E7%AB%99%EF%BC%88CCPC%202026%20Changchun%20Site%EF%BC%89","problems","D","submissions","%233386874.cpp"],"i":false,"f":[[["",{"children":["view",{"children":["contests",{"children":[["contest","2026-10-20%20%E7%AC%AC%E5%8D%81%E4%BA%8C%E5%B1%8A%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%AB%9E%E8%B5%9B%20%E9%95%BF%E6%98%A5%E7%AB%99%EF%BC%88CCPC%202026%20Changchun%20Site%EF%BC%89","d"],{"children":["problems",{"children":[["problem","D","d"],{"children":["submissions",{"children":[["file","%233386874.cpp","d"],{"children":["__PAGE__",{}]}]}]}]}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Training-Archive/_next/static/css/52ad6a3ee7515c8c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"charSet":"UTF-8"}],["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","link",null,{"rel":"icon","type":"image/png","href":"https://appleblue17.github.io/Training-Archive/archive-bot.png"}]]}],["$","body",null,{"className":"__className_e3f162 antialiased","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[],"errorScripts":[],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"flex min-h-[50vh] flex-col items-center justify-center gap-4 p-8 text-center","children":[["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"m13.5 8.5-5 5","key":"1cs55j"}],["path",{"d":"m8.5 8.5 5 5","key":"a8mexj"}],["circle",{"cx":"11","cy":"11","r":"8","key":"4ej97u"}],["path",{"d":"m21 21-4.3-4.3","key":"1qie3q"}]],"className":"lucide-search-x size-10 text-gray-500","aria-hidden":true}],["$","h2",null,{"className":"text-lg font-semibold text-slate-100","children":"Page not found"}],["$","p",null,{"className":"max-w-md text-sm text-gray-400","children":"The page you are looking for does not exist or has been moved."}],["$","$L6",null,{"href":"/","children":"Back to contest list","className":"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/40 disabled:pointer-events-none disabled:opacity-50 bg-blue-700 text-white hover:bg-blue-600 h-9 px-4 py-2","ref":null}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"my-4","children":[["$","p",null,{"className":"mt-0 border-t border-gray-700 pt-4 text-center text-sm text-gray-400","children":["© 2025 Training Archive ·"," ",["$","a",null,{"href":"https://github.com/appleblue17/Training-Archive/","target":"_blank","rel":"noopener noreferrer","className":"hover:text-blue-300","children":[["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"M15 3h6v6","key":"1q9fwt"}],["path",{"d":"M10 14 21 3","key":"gplh6r"}],["path",{"d":"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6","key":"a6xqqp"}]],"className":"lucide-external-link mr-1 inline size-4"}],"GitHub"]}]," ","· MIT License"]}],["$","p",null,{"className":"mt-2 text-center text-sm text-gray-400","children":["Designed and developed by",["$","a",null,{"href":"https://github.com/Appleblue17","target":"_blank","rel":"noopener noreferrer","className":"px-1 text-blue-400 hover:text-blue-300","children":"Appleblue17"}]]}],["$","p",null,{"className":"mt-2 text-center text-xs text-gray-500","children":"Disclaimer: This project is for educational purposes only. Use at your own risk."}]]}]]}]]}]]}],{"children":["view",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["contests",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$L7","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["contest","2026-10-20%20%E7%AC%AC%E5%8D%81%E4%BA%8C%E5%B1%8A%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%AB%9E%E8%B5%9B%20%E9%95%BF%E6%98%A5%E7%AB%99%EF%BC%88CCPC%202026%20Changchun%20Site%EF%BC%89","d"],"$L8",{"children":["problems","$L9",{"children":[["problem","D","d"],"$La",{"children":["submissions","$Lb",{"children":[["file","%233386874.cpp","d"],"$Lc",{"children":["__PAGE__","$Ld",{},null,false]},null,false]},null,false]},null,false]},null,false]},null,false]},null,false]},null,false]},["$Le",[],[]],false],"$Lf",false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+12:I[47945,[],"OutletBoundary"]
+14:I[18788,[],"AsyncMetadataOutlet"]
+16:I[47945,[],"ViewportBoundary"]
+18:I[47945,[],"MetadataBoundary"]
+19:"$Sreact.suspense"
+7:["$","$L4",null,{}]
+8:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+9:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+b:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+c:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+d:["$","$1","c",{"children":["$L11",null,["$","$L12",null,{"children":["$L13",["$","$L14",null,{"promise":"$@15"}]]}]]}]
+e:["$","div","l",{"className":"w-full space-y-6 p-8","role":"status","aria-label":"Loading","children":[["$","span",null,{"className":"sr-only","children":"Loading..."}],["$","div",null,{"className":"h-8 w-48 animate-pulse rounded bg-gray-800"}],["$","div",null,{"className":"space-y-3","children":[["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}],["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}],["$","div",null,{"className":"h-16 animate-pulse rounded-lg border border-gray-700 bg-gray-800/60"}]]}],["$","div",null,{"className":"flex gap-2","children":[["$","div",null,{"className":"h-9 w-24 animate-pulse rounded-md bg-gray-800"}],["$","div",null,{"className":"h-9 w-24 animate-pulse rounded-md bg-gray-800"}]]}]]}]
+f:["$","$1","h",{"children":[null,[["$","$L16",null,{"children":"$L17"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L18",null,{"children":["$","div",null,{"hidden":true,"children":["$","$19",null,{"fallback":null,"children":"$L1a"}]}]}]]}]
+1b:I[65524,["672","static/chunks/672-3fcef371aa1a9560.js","337","static/chunks/337-209c8b312020ab55.js","494","static/chunks/494-91caef3d2b8f2aee.js","41","static/chunks/app/view/contests/%5Bcontest%5D/problems/%5Bproblem%5D/submissions/%5Bfile%5D/page-4e0982375720c399.js"],"default"]
+1c:T3c41,#pragma GCC optimize(2)
+#include <bits/stdc++.h>
+using namespace std;
+#define int __int128
+// #define int long long
+#define ll long long
+// #define i128 __int128
+const int N=110, INF=((int)1)<<120;
+
+int exgcd(int a,int b,int& x,int& y){
+    if(!b){
+        x=1,y=0;
+        return a;
+    }
+    int tmp=exgcd(b,a%b,y,x);
+    y-=a/b*x;
+    return tmp;
+}
+
+int myfloor(int x,int y){
+    assert(y>0);
+    if(x>0) return x/y;
+    else return -((-x+y-1)/y);
+}
+int myceil(int x,int y){
+    assert(y>0);
+    if(x>0) return (x+y-1)/y;
+    else return -((-x)/y);
+}
+
+// ---------- 2-D integer feasibility ----------
+struct Line {
+    int a, b, c; // a*s + b*t <= c
+};
+
+bool feasible_lp(const vector<Line>& ls, long double& sx, long double& sy,
+                 int& xlo, int& xhi, int& ylo, int& yhi) {
+    vector<pair<long double,long double>> pts;
+    int n = ls.size();
+    bool got = false;
+    __int128 xmn = 0, xmd = 1, xMx = 0, xMd = 1;
+    __int128 ymn = 0, ymd = 1, yMx = 0, yMd = 1;
+    for (int i = 0; i < n; ++i) {
+        for (int j = i + 1; j < n; ++j) {
+            __int128 a1 = ls[i].a, b1 = ls[i].b, c1 = ls[i].c;
+            __int128 a2 = ls[j].a, b2 = ls[j].b, c2 = ls[j].c;
+            __int128 det = a1 * b2 - a2 * b1;
+            if (det == 0) continue;
+            __int128 numx = c1 * b2 - c2 * b1;
+            __int128 numy = a1 * c2 - a2 * c1;
+            if (det < 0) { det = -det; numx = -numx; numy = -numy; }
+            long double x = (long double)numx / (long double)det;
+            long double y = (long double)numy / (long double)det;
+            bool ok = true;
+            for (auto& L : ls) {
+                if ((__int128)L.a * numx + (__int128)L.b * numy > (__int128)L.c * det) {
+                    ok = false;
+                    break;
+                }
+            }
+            if (ok) {
+                pts.push_back({x, y});
+                if (!got) {
+                    xmn = xMx = numx; xmd = xMd = det;
+                    ymn = yMx = numy; ymd = yMd = det;
+                    got = true;
+                } else {
+                    if (numx * xmd < xmn * det) { xmn = numx; xmd = det; }
+                    if (numx * xMd > xMx * det) { xMx = numx; xMd = det; }
+                    if (numy * ymd < ymn * det) { ymn = numy; ymd = det; }
+                    if (numy * yMd > yMx * det) { yMx = numy; yMd = det; }
+                }
+            }
+        }
+    }
+    if (!got) return false;
+
+    auto ceil_div = [](__int128 num, __int128 den) -> __int128 {
+        if (num >= 0) return (num + den - 1) / den;
+        return -((-num) / den);
+    };
+    auto floor_div = [](__int128 num, __int128 den) -> __int128 {
+        if (num >= 0) return num / den;
+        return -((-num + den - 1) / den);
+    };
+    xlo = (int)ceil_div(xmn, xmd);
+    xhi = (int)floor_div(xMx, xMd);
+    ylo = (int)ceil_div(ymn, ymd);
+    yhi = (int)floor_div(yMx, yMd);
+
+    sx = sy = 0;
+    for (auto& p : pts) {
+        sx += p.first;
+        sy += p.second;
+    }
+    sx /= pts.size();
+    sy /= pts.size();
+    return true;
+}
+
+__int128 floordiv256(__int128 n, __int128 d) {
+    if (n >= 0) return n / d;
+    return -((-n + d - 1) / d);
+}
+__int128 ceildiv256(__int128 n, __int128 d) {
+    if (n >= 0) return (n + d - 1) / d;
+    return -((-n) / d);
+}
+
+bool try_t_value(const vector<Line>& base, int tv, int& X, int& Y) {
+    __int128 lo = -(((__int128)1) << 120);
+    __int128 hi =  (((__int128)1) << 120);
+    for (auto& L : base) {
+        __int128 rem = (__int128)L.c - (__int128)L.b * tv;
+        if (L.a == 0) {
+            if (rem < 0) return false;
+        } else if (L.a > 0) {
+            hi = min(hi, floordiv256(rem, L.a));
+        } else {
+            lo = max(lo, -floordiv256(rem, -L.a));
+        }
+    }
+    if (lo > hi) return false;
+    __int128 sv = lo;
+    for (auto& L : base) {
+        if ((__int128)L.a * sv + (__int128)L.b * tv > (__int128)L.c) return false;
+    }
+    X = (int)sv;
+    Y = tv;
+    return true;
+}
+
+bool solve_ilp_rec(const vector<Line>& base, int xlo, int xhi,
+                    int ylo, int yhi, int& X, int& Y) {
+    vector<Line> ls = base;
+    ls.push_back({1, 0, xhi});
+    ls.push_back({-1, 0, -xlo});
+    ls.push_back({0, 1, yhi});
+    ls.push_back({0, -1, -ylo});
+
+    long double x, y;
+    int xmin, xmax, ymin, ymax;
+    if (!feasible_lp(ls, x, y, xmin, xmax, ymin, ymax)) return false;
+
+    auto exact = [&](int px, int py) -> bool {
+        if (px < xlo || px > xhi || py < ylo || py > yhi) return false;
+        for (auto& L : base) {
+            if ((__int128)L.a * px + (__int128)L.b * py > (__int128)L.c) return false;
+        }
+        return true;
+    };
+
+    int rx = llroundl(x), ry = llroundl(y);
+    if (exact(rx, ry)) { X = rx; Y = ry; return true; }
+
+    int fx0 = floorl(x), fx1 = ceill(x);
+    int fy0 = floorl(y), fy1 = ceill(y);
+    int cx[2] = {fx0, fx1}, cy[2] = {fy0, fy1};
+    for (int i = 0; i < 2; ++i) {
+        for (int j = 0; j < 2; ++j) {
+            if (exact(cx[i], cy[j])) { X = cx[i]; Y = cy[j]; return true; }
+        }
+    }
+
+    int nxlo = max(xlo, xmin);
+    int nxhi = min(xhi, xmax);
+    int nylo = max(ylo, ymin);
+    int nyhi = min(yhi, ymax);
+
+    if (nxlo > nxhi || nylo > nyhi) return false;
+    if (nxlo == nxhi && nylo == nyhi) {
+        if (exact(nxlo, nylo)) { X = nxlo; Y = nylo; return true; }
+        return false;
+    }
+
+    int xr = nxhi - nxlo + 1;
+    int yr = nyhi - nylo + 1;
+
+    // Split the larger integer range at its midpoint.  Branch constraints are
+    // kept as a box, so the LP always has only the original 6 + 4 lines.
+    if (xr >= yr) {
+        int mid = nxlo + (nxhi - nxlo) / 2;
+        if (x <= (long double)mid) {
+            if (solve_ilp_rec(base, nxlo, mid, nylo, nyhi, X, Y)) return true;
+            return solve_ilp_rec(base, mid + 1, nxhi, nylo, nyhi, X, Y);
+        } else {
+            if (solve_ilp_rec(base, mid + 1, nxhi, nylo, nyhi, X, Y)) return true;
+            return solve_ilp_rec(base, nxlo, mid, nylo, nyhi, X, Y);
+        }
+    } else {
+        int mid = nylo + (nyhi - nylo) / 2;
+        if (y <= (long double)mid) {
+            if (solve_ilp_rec(base, nxlo, nxhi, nylo, mid, X, Y)) return true;
+            return solve_ilp_rec(base, nxlo, nxhi, mid + 1, nyhi, X, Y);
+        } else {
+            if (solve_ilp_rec(base, nxlo, nxhi, mid + 1, nyhi, X, Y)) return true;
+            return solve_ilp_rec(base, nxlo, nxhi, nylo, mid, X, Y);
+        }
+    }
+}
+
+bool solve_ilp(const vector<Line>& ls, int& X, int& Y) {
+    long double x, y;
+    int xlo, xhi, ylo, yhi;
+    if (!feasible_lp(ls, x, y, xlo, xhi, ylo, yhi)) return false;
+
+    auto exact0 = [&](int px, int py) -> bool {
+        for (auto& L : ls) {
+            if ((__int128)L.a * px + (__int128)L.b * py > (__int128)L.c) return false;
+        }
+        return true;
+    };
+    int rx = llroundl(x), ry = llroundl(y);
+    if (exact0(rx, ry)) { X = rx; Y = ry; return true; }
+
+    // Cheap heuristic requested: search integer points around the centroid.
+    for (int dx = -3; dx <= 3; ++dx) {
+        for (int dy = -3; dy <= 3; ++dy) {
+            int px = rx + dx, py = ry + dy;
+            if (exact0(px, py)) { X = px; Y = py; return true; }
+        }
+    }
+
+    if (xlo > xhi || ylo > yhi) return false;
+
+    // Also try the four corners and the midpoint of the exact integer box.
+    int xs[2] = {xlo, xhi}, ys[2] = {ylo, yhi};
+    for (int i = 0; i < 2; ++i) {
+        for (int j = 0; j < 2; ++j) {
+            if (exact0(xs[i], ys[j])) { X = xs[i]; Y = ys[j]; return true; }
+        }
+    }
+    int xm = xlo + (xhi - xlo) / 2;
+    int ym = ylo + (yhi - ylo) / 2;
+    if (exact0(xm, ym)) { X = xm; Y = ym; return true; }
+
+    // Fast path: fix the second variable t, then the constraints reduce to a
+    // 1-D interval for the first variable s.  Sample t and try the interval's
+    // left endpoint; this finds a point in a few tries when the feasible set
+    // is not extremely thin.
+    __int128 trange = (__int128)yhi - (__int128)ylo;
+    auto try_t = [&](int tv) -> bool { return try_t_value(ls, tv, X, Y); };
+    if (try_t(ylo) || try_t(yhi)) return true;
+    int ty = llroundl(y);
+    if (try_t(ty)) return true;
+    if (ty > ylo && try_t(ty - 1)) return true;
+    if (ty < yhi && try_t(ty + 1)) return true;
+
+    if (trange <= 20000) {
+        for (int tv = ylo; tv <= yhi; ++tv) {
+            if (try_t(tv)) return true;
+        }
+    } else {
+        unsigned long long rng = 88172645463325252ULL;
+        rng ^= (unsigned long long)(long long)xlo;
+        rng *= 0x9E3779B97F4A7C15ULL;
+        rng ^= (unsigned long long)(long long)yhi;
+        for (int it = 0; it < 20000; ++it) {
+            rng ^= rng << 13; rng ^= rng >> 7; rng ^= rng << 17;
+            unsigned long long r = rng >> 1;
+            __int128 off = (trange * (__int128)r) / (((__int128)1) << 63);
+            int tv = ylo + (int)off;
+            if (try_t(tv)) return true;
+        }
+    }
+    return solve_ilp_rec(ls, xlo, xhi, ylo, yhi, X, Y);
+}
+bool add_k_interval(int base, int coef, int lo, int hi, int& klo, int& khi) {
+    if (coef == 0) return base >= lo && base <= hi;
+    if (coef > 0) {
+        klo = max(klo, myceil(lo - base, coef));
+        khi = min(khi, myfloor(hi - base, coef));
+    } else {
+        klo = max(klo, myceil(base - hi, -coef));
+        khi = min(khi, myfloor(base - lo, -coef));
+    }
+    return true;
+}
+
+// Direct enumeration of the smaller of the two child coordinates.  This is
+// exact and very fast when min(X,Y) is small, which happens near the bottom
+// of the backward construction.
+bool split_by_enum(int A, int B, int C, int D, int X, int Y, int K,
+                   int& s_out, int& t_out) {
+    const int BIGK = ((int)1) << 120;
+    int L = X + Y - K;
+    if (X <= Y) {
+        int P = A, Q = C;
+        int ap = P >= 0 ? P : -P;
+        int aq = Q >= 0 ? Q : -Q;
+        int al, be;
+        int g = exgcd(ap, aq, al, be);
+        int alpha = P >= 0 ? al : -al;
+        int beta  = Q >= 0 ? be : -be;
+        int dt = Q / g, ds = -P / g;
+        int ydy = B * dt - D * ds;
+        for (int xv = 0; xv <= X; ++xv) {
+            if (xv % g) continue;
+            int t0 = alpha * (xv / g);
+            int s0 = beta  * (xv / g);
+            int y0 = B * t0 - D * s0;
+            int yl = max((int)0, L - xv);
+            int yh = min(Y, K - xv);
+            if (yl > yh) continue;
+            int klo = -BIGK, khi = BIGK;
+            if (!add_k_interval(y0, ydy, yl, yh, klo, khi)) continue;
+            if (klo > khi) continue;
+            int k = klo;
+            int t = t0 + dt * k;
+            int s = s0 + ds * k;
+            int x = A * t + C * s;
+            int y = B * t - D * s;
+            if (x == xv && 0 <= y && y <= Y && L <= x + y && x + y <= K) {
+                s_out = s; t_out = t;
+                return true;
+            }
+        }
+    } else {
+        int P = B, Q = -D;
+        int ap = P >= 0 ? P : -P;
+        int aq = Q >= 0 ? Q : -Q;
+        int al, be;
+        int g = exgcd(ap, aq, al, be);
+        int alpha = P >= 0 ? al : -al;
+        int beta  = Q >= 0 ? be : -be;
+        int dt = Q / g, ds = -P / g;
+        int xdx = A * dt + C * ds;
+        for (int yv = 0; yv <= Y; ++yv) {
+            if (yv % g) continue;
+            int t0 = alpha * (yv / g);
+            int s0 = beta  * (yv / g);
+            int x0 = A * t0 + C * s0;
+            int xl = max((int)0, L - yv);
+            int xh = min(X, K - yv);
+            if (xl > xh) continue;
+            int klo = -BIGK, khi = BIGK;
+            if (!add_k_interval(x0, xdx, xl, xh, klo, khi)) continue;
+            if (klo > khi) continue;
+            int k = klo;
+            int t = t0 + dt * k;
+            int s = s0 + ds * k;
+            int x = A * t + C * s;
+            int y = B * t - D * s;
+            if (y == yv && 0 <= x && x <= X && L <= x + y && x + y <= K) {
+                s_out = s; t_out = t;
+                return true;
+            }
+        }
+    }
+    return false;
+}
+
+// -------------------------------------------
+ll T,a_,b_,c_;
+int a,b,c,g;
+
+bool solve(int d){
+    int u,v;
+    exgcd(b,c,u,v);
+    
+    int ans=-1,X=0,Y=0;
+    for(int k=0;k<=60;k++){
+        int K=(1ll<<k);
+        int s=d*K;
+
+        if(s%g) continue;
+        s/=g;
+        int x0=u*s,y0=v*s;
+        // x=x0+c*t, y=y0-b*t
+        int L=-INF,R=INF;
+
+        // x>=0  ->  c*t >= -x0
+        L=max(L,myceil(-x0,c));
+        // y>=0  ->  b*t <= y0
+        R=min(R,myfloor(y0,b));
+        // x+y<=K ->  (x0+y0)+(c-b)t <= K
+        R=min(R,myfloor(K-x0-y0,c-b)); // c>b
+
+        if(L<=R){
+            int t=L;
+            X=x0+c*t, Y=y0-b*t;
+            // cout<<"! find k="<<k<<", "<<L<<","<<R<<" | "<<t<<" "<<X<<" "<<Y<<endl;
+            ans=k;
+            break;
+        }
+    }
+    if(ans==-1) return 0;
+    
+    cout<<(ll)ans<<endl;
+    int lst=d;
+    for(int k=ans-1;k>=0;k--){
+        if(lst==0 || lst==b*g || lst==c*g){
+            cout<<(ll)(lst+a)<<" "<<(ll)(lst+a)<<endl;
+            if(k){
+                ll nxt; cin>>nxt;
+            }
+            continue;
+        }
+        
+        int K=(1ll<<k);
+        int h=__gcd(g,K);
+        int A=K/h*u, B=K/h*v, C=c, D=b;
+        // x=A*t+C*s, y=B*t-D*s
+        
+        // cout<<A<<" "<<B<<" "<<C<<" "<<D<<endl;
+
+        // Constraints on (s,t) from:
+        // x = A*t + C*s >= 0
+        // x = A*t + C*s <= X
+        // y = B*t - D*s >= 0
+        // y = B*t - D*s <= Y
+        // x+y >= X+Y-K
+        // x+y <= K
+        vector<Line> ls = {
+            { -C,      -A,       0 },          // x >= 0        : -C*s - A*t <= 0
+            {  C,       A,       X },          // x <= X        :  C*s + A*t <= X
+            {  D,      -B,       0 },          // y >= 0        :  D*s - B*t <= 0
+            { -D,       B,       Y },          // y <= Y        : -D*s + B*t <= Y
+            { -(C-D),  -(A+B),  -(X+Y-K) },    // x+y >= X+Y-K  : -(C-D)s - (A+B)t <= -(X+Y-K)
+            {   C-D,    A+B,     K }           // x+y <= K      :  (C-D)s + (A+B)t <= K
+        }; // as+bt<=c
+
+        int x=0,y=0;
+        bool got=false;
+        // Cheap exact pruning: one of these pairs is already in S_k.
+        // (The third condition must be X+Y <= K, not >= K.)
+        if (X >= K) { x = K; y = 0; got = true; }
+        else if (Y >= K) { x = 0; y = K; got = true; }
+        else if (X + Y <= K) { x = 0; y = 0; got = true; }
+        if (!got) {
+            int s=0,t=0;
+            if(min(X,Y) <= 200000) got=split_by_enum(A,B,C,D,X,Y,K,s,t);
+            if(!got) got=solve_ilp(ls,s,t);
+            if(got){ x=A*t + C*s; y=B*t - D*s; }
+        }
+        if(got){
+            // cout<<"! find: "<<t<<","<<s<<" "<<x<<","<<y<<" "<<x+y<<endl;
+            // cout<<"  X,Y = "<<X<<" "<<Y<<"  lim = "<<X+Y-K<<" "<<K<<endl;
+            
+            int xx=X-x,yy=Y-y;
+            int val1=((x*b+y*c)*g)/K+a,val2=((xx*b+yy*c)*g)/K+a;
+            cout<<(ll)val1<<" "<<(ll)val2<<endl;
+            if(k){
+                ll nxt; cin>>nxt; lst=nxt-a;
+                // cout<<"> "<<nxt<<endl;
+                if(nxt==val1) X=x,Y=y;
+                else X=xx,Y=yy;
+            }
+        }
+        else assert(0);
+    }
+    return 1;
+}
+
+signed main(){
+    ios::sync_with_stdio(false);
+    cin.tie(0);
+
+    cin>>a_>>b_>>c_; a=a_,b=b_,c=c_;
+    b-=a, c-=a;
+    g=__gcd(b,c);
+    b/=g, c/=g;
+
+    cin>>T;
+    while(T--){
+        ll d; cin>>d;
+        // cout<<"get "<<d<<endl;
+        d-=a;
+        int res=solve(d);
+        if(!res) cout<<-1<<endl;
+    }
+}11:["$","div",null,{"className":"flex min-h-screen justify-center py-4","children":["$","div",null,{"className":"mx-auto w-4/5","children":[["$","header",null,{"className":"relative w-full rounded-lg py-2 text-slate-300","children":[["$","$L6",null,{"href":"/","children":["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8","key":"5wwlr5"}],["path",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z","key":"r6nss1"}]],"className":"lucide-house absolute -left-10 top-3 size-6 transition-colors hover:text-gray-400"}]}],["$","h1",null,{"className":"text-2xl font-semibold tracking-wide","children":"File Viewer"}],["$","p",null,{"className":"ml-4 mt-2 text-base text-gray-400","children":[["$","span",null,{"className":"px-2 text-lg text-gray-200","children":"/"}],"2026-10-20 第十二届中国大学生程序设计竞赛 长春站（CCPC 2026 Changchun Site）",[["$","span",null,{"className":"px-2 text-lg text-slate-300","children":"/"}],"D",[["$","span",null,{"className":"px-2 text-lg text-slate-300","children":"/"}],"submissions"]],["$","span",null,{"className":"px-2 text-lg text-slate-300","children":"/"}],"#3386874.cpp"]}],["$","div",null,{"className":"absolute right-8 top-2 flex items-center gap-2","children":[["$","a",null,{"href":"/Training-Archive/contests/2026-10-20 第十二届中国大学生程序设计竞赛 长春站（CCPC 2026 Changchun Site）/problems/D/submissions/#3386874.cpp","download":true,"className":"rounded bg-gray-700 px-3 py-1 text-sm text-white hover:bg-gray-600","children":[["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"M12 15V3","key":"m9g1x1"}],["path",{"d":"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4","key":"ih7n3h"}],["path",{"d":"m7 10 5 5 5-5","key":"brsn70"}]],"className":"lucide-download mr-2 inline-block text-base size-4"}],"Download"]}],["$","a",null,{"href":"/Training-Archive/contests/2026-10-20 第十二届中国大学生程序设计竞赛 长春站（CCPC 2026 Changchun Site）/problems/D/submissions/#3386874.cpp","target":"_blank","rel":"noopener noreferrer","className":"rounded bg-gray-700 px-3 py-1 text-sm text-white hover:bg-gray-600","children":[["$","$L5",null,{"ref":"$undefined","iconNode":[["path",{"d":"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z","key":"1oefj6"}],["path",{"d":"M14 2v5a1 1 0 0 0 1 1h5","key":"wfsgrz"}],["path",{"d":"M10 9H8","key":"b1mrlr"}],["path",{"d":"M16 13H8","key":"t4e002"}],["path",{"d":"M16 17H8","key":"z1uh3a"}]],"className":"lucide-file-text mr-2 inline-block text-base size-4"}],"Raw File"]}]]}]]}],["$","main",null,{"className":"mt-4 flex w-full items-start justify-center gap-4","children":[["$","div",null,{"className":"flex-grow","children":["$","$L1b",null,{"code":"$1c","ext":".cpp"}]}],"$L1d"]}]]}]}]
+1d:["$","div",null,{"className":"flex-shrink-0 basis-1/5 space-y-2 overflow-auto","children":[["$","div",null,{"className":"overflow-auto","children":[["$","h2",null,{"className":"px-1 py-1 text-sm font-medium text-gray-300","children":"File"}],["$","div",null,{"className":"rounded border-2 border-gray-400 bg-black/80 px-2 py-3 font-mono text-sm text-green-300","children":[["$","div","name",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Name","]"]}]," ",["$","span",null,{"className":"text-green-200","children":"#3386874.cpp"}]]}],["$","div","size",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Size","]"]}]," ",["$","span",null,{"className":"text-yellow-400","children":"15.06 KB"}]]}]]}]]}],["$","div",null,{"className":"overflow-auto","children":[["$","h2",null,{"className":"px-1 py-1 text-sm font-medium text-gray-300","children":"Problem"}],["$","div",null,{"className":"rounded border-2 border-gray-400 bg-black/80 px-2 py-3 font-mono text-sm text-green-300","children":[["$","div","name",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Name","]"]}]," ",["$","span",null,{"className":"text-green-200","children":"平均"}]]}],["$","div","link",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Link","]"]}]," ",["$","a",null,{"href":"https://qoj.ac/contest/4582/problem/22913","target":"_blank","rel":"noopener noreferrer","className":"text-indigo-400 underline hover:text-indigo-200","children":"https://qoj.ac/contest/4582/problem/22913"}]]}],["$","div","time_limit",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Time Limit","]"]}]," ",["$","span",null,{"className":"text-yellow-400","children":"2 s"}]]}],["$","div","memory_limit",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Memory Limit","]"]}]," ",["$","span",null,{"className":"text-yellow-400","children":"512 MB"}]]}],["$","div","solved",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Solved","]"]}]," ",["$","span",null,{"className":"text-cyan-400","children":"true"}]]}],["$","div","submit_time",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Submit Time","]"]}]," ",["$","span",null,{"className":"text-pink-400","children":"2026/11/06 12:50:50"}]]}],["$","div","solve_time",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Solve Time","]"]}]," ",["$","span",null,{"className":"text-pink-400","children":"2026/11/06 12:50:50"}]]}]]}]]}],["$","div",null,{"className":"overflow-auto","children":[["$","h2",null,{"className":"px-1 py-1 text-sm font-medium text-gray-300","children":"Contest"}],["$","div",null,{"className":"rounded border-2 border-gray-400 bg-black/80 px-2 py-3 font-mono text-sm text-green-300","children":[["$","div","name",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Name","]"]}]," ",["$","span",null,{"className":"text-green-200","children":"第十二届中国大学生程序设计竞赛 长春站（CCPC 2026 Changchun Site）"}]]}],["$","div","date",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Date","]"]}]," ",["$","span",null,{"className":"text-pink-400","children":"2026-10-20"}]]}],["$","div","start_time",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Start Time","]"]}]," ",["$","span",null,{"className":"text-pink-400","children":"2026/10/20 09:10:52"}]]}],["$","div","end_time",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":["$L1e"," ","$L1f"]}],"$L20","$L21"]}]]}]]}]
+1e:["$","span",null,{"className":"text-blue-400","children":["[","End Time","]"]}]
+1f:["$","span",null,{"className":"text-pink-400","children":"2026/10/20 14:10:52"}]
+20:["$","div","link",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Link","]"]}]," ",["$","a",null,{"href":"https://qoj.ac/contest/4582","target":"_blank","rel":"noopener noreferrer","className":"text-indigo-400 underline hover:text-indigo-200","children":"https://qoj.ac/contest/4582"}]]}]
+21:["$","div","difficulty",{"className":"mb-1 break-all","style":{"textIndent":"-1.2em","paddingLeft":"1.2em"},"children":[["$","span",null,{"className":"text-blue-400","children":["[","Difficulty","]"]}]," ",["$","span",null,{"className":"text-green-200","children":"null"}]]}]
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+13:null
+15:{"metadata":[["$","title","0",{"children":"#3386874.cpp · 平均 · 第十二届中国大学生程序设计竞赛 长春站（CCPC 2026 Changchun Site） · Training Archive"}]],"error":null,"digest":"$undefined"}
+1a:"$15:metadata"
