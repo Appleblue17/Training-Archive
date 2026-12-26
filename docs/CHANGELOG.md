@@ -38,6 +38,7 @@
 
 ### Changed
 
+- **手动 `ta.py report` 生成后自动 commit+push**：与 daemon 流程一致，`report` 成功后自动调用 `commit_and_push`（仅 deploy 分支；非 deploy 分支会跳过并提示）；加 `--no-commit` 可关闭
 - **`report.py` 不带参数不再全量扫描**（`report.py` / `ta.py`）：原先 `python3 ... report` 无参数会扫描所有已结束缺 review 的比赛并逐场调用 DeepSeek（耗时长、耗 token）；现在无参数直接拒绝并提示，需显式 `python3 ta.py report --all` 才全量补生成；指定比赛仍用 `report "<文件夹>"` 或 `report --links "<url>"`
 - **QOJ 列表解析不再逐条打印未订阅比赛**（`qoj.py`）：`/contests` 有几千场，原先每场都 log 一行 "is not subscribed, skipping" 刷屏；改为末尾汇总一行（扫描行数 / 跳过数 / 待抓数）
 - **Chrome 默认改为非无头**（`platforms/base.py`）：原默认 headless，QOJ 会被 Cloudflare 拦；现在只有 `CHROME_HEADLESS=1/true/yes` 才加 `--headless`，默认走非无头（无桌面的 Linux 用 `ta.py` 自动 xvfb）。无 `DISPLAY` 且非 headless 时启动 Chrome 会报清晰错误（提示用 `ta.py` 或设置 `CHROME_HEADLESS=1`）

@@ -521,6 +521,27 @@ def generate_reviews_for_links(links_filter, contests_root="contests"):
     return generated, failed
 
 
+def _auto_commit(generated):
+    """手动生成报告后自动 commit+push（仅 deploy 分支；daemon 自己会提交）。"""
+    if not generated:
+        return
+    try:
+        daemon_dir = os.path.dirname(os.path.abspath(__file__))
+        if daemon_dir not in sys.path:
+            sys.path.insert(0, daemon_dir)
+        import daemon
+        branch = daemon.git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+        if branch != daemon.DEPLOY_BRANCH:
+            print(
+                f"[report] current branch is '{branch}', not "
+                f"'{daemon.DEPLOY_BRANCH}'; skip auto commit/push (commit manually)."
+            )
+            return
+        daemon.commit_and_push()
+    except Exception as e:
+        print(f"[report] auto commit/push failed: {e}")
+
+
 def main(argv=None):
     """CLI 入口，返回进程退出码。
 
@@ -533,6 +554,7 @@ def main(argv=None):
     args = [a for a in argv if not a.startswith("--")]
     from_crawl = "--from-crawl" in argv
     scan_all = "--all" in argv
+    commit = "--commit" in argv
 
     # --links "link1,link2"：只对指定订阅链接的比赛生成（服务器 sync 补抓已过期
     # 比赛时，同一批爬取可能同时含历史比赛，历史比赛不生成报告，用 --links 过滤）。
@@ -565,6 +587,8 @@ def main(argv=None):
         generated = statuses.count("generated")
         failed = statuses.count("failed")
         print(f"[report] Generated {generated} review(s) from crawl ({failed} failed).")
+        if commit:
+            _auto_commit(generated)
         return 1 if failed else 0
     if links_filter:
         # 订阅驱动（daemon 的 sync/fire）：报告条件 = 订阅里填了 end_time 的
@@ -573,11 +597,15 @@ def main(argv=None):
         # 失败返回非零 → daemon 阻断 sync/fire（不 mark archived，下次重试）。
         generated, failed = generate_reviews_for_links(links_filter)
         print(f"[report] Generated {generated} review(s) for links ({failed} failed).")
+        if commit:
+            _auto_commit(generated)
         return 1 if failed else 0
     if args:
         target = args[0]
         status = generate_review(target)
         print(f"[report] {target}: {status}.")
+        if commit and status == "generated":
+            _auto_commit(1)
         return 0 if status != "failed" else 1
     if not scan_all:
         print(
@@ -591,6 +619,8 @@ def main(argv=None):
     print("[report] --all: scanning every ended contest missing review.md ...")
     generated, failed = generate_reviews_for_all()
     print(f"[report] Generated {generated} review(s) ({failed} failed).")
+    if commit:
+        _auto_commit(generated)
     return 1 if failed else 0
 
 
