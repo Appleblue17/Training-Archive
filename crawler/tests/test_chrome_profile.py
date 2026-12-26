@@ -53,8 +53,8 @@ def test_init_driver_uses_persistent_profile(monkeypatch, tmp_path):
     base.BaseCrawler.init_driver(c)
 
     assert captured["user_data_dir"] == str(tmp_path / "profile")
-    args = captured["options"].arguments
-    assert any(a.startswith("--remote-debugging-port=") for a in args)
+    # 端口必须走 uc.Chrome(port=...)，否则会被 uc 自己追加的随机端口覆盖
+    assert captured["port"] == 9333
 
 
 def test_login_reuses_persistent_session(monkeypatch):

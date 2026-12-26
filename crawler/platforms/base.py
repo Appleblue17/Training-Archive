@@ -580,10 +580,12 @@ class BaseCrawler:
         if profile_dir:
             os.makedirs(profile_dir, exist_ok=True)
             driver_kwargs["user_data_dir"] = profile_dir
-        # 手动登录时开放 CDP 端口，经 SSH 隧道在本机 Chrome 里操作远程页面。
+        # 手动登录时开放固定 CDP 端口，经 SSH 隧道在本机 Chrome 里操作远程页面。
+        # 必须走 uc.Chrome(port=...)：uc 自己会追加 --remote-debugging-port=<随机>
+        # 覆盖 options 里的同名参数（实测只监听随机端口，9222 不生效）。
         debug_port = _chromedriver_debug_port()
         if debug_port:
-            options.add_argument(f"--remote-debugging-port={debug_port}")
+            driver_kwargs["port"] = int(debug_port)
         try:
             self.driver = uc.Chrome(**driver_kwargs)
             self.driver.set_page_load_timeout(30)
