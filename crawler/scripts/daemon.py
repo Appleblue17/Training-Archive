@@ -225,6 +225,27 @@ def git(*args, check=True):
                           encoding="utf-8", errors="replace", check=check)
 
 
+def _qoj_enabled():
+    try:
+        with open(os.path.join(REPO_ROOT, "crawler", "config.json"), encoding="utf-8") as f:
+            return bool(json.load(f).get("qoj", {}).get("enabled", False))
+    except Exception:
+        return False
+
+
+def warn_if_qoj_headless():
+    """QOJ 需要非无头（Xvfb）运行；手工直接跑 daemon.py 时最容易漏掉。"""
+    headless = os.environ.get("CHROME_HEADLESS", "1").strip().lower() not in (
+        "0", "false", "no",
+    )
+    if headless and _qoj_enabled():
+        log(
+            "[WARN] QOJ is enabled but Chrome runs headless (CHROME_HEADLESS != 0); "
+            "Cloudflare will block login. Use: xvfb-run -a env CHROME_HEADLESS=0 "
+            "python3 crawler/scripts/daemon.py <cmd>, or use the systemd service."
+        )
+
+
 def setup_env():
     """加载根目录 .env（cron/服务环境不继承 shell 环境变量）。"""
     env_file = os.path.join(REPO_ROOT, ".env")
@@ -232,6 +253,7 @@ def setup_env():
         load_dotenv(env_file)
     else:
         log("[WARN] .env not found; platform logins may fail.")
+    warn_if_qoj_headless()
 
 
 def ensure_deploy_branch():
