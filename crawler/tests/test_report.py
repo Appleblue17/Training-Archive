@@ -223,9 +223,18 @@ def test_main_links_reports_failure(monkeypatch):
     assert report.main(["--links", "https://qoj.ac/contest/1"]) == 1
 
 
-def test_main_no_args_full_scan(monkeypatch):
+def test_main_no_args_refuses_full_scan(monkeypatch, capsys):
+    called = []
+    monkeypatch.setattr(report, "generate_reviews_for_all",
+                        lambda **k: called.append("all") or (2, 0))
+    assert report.main([]) == 1
+    assert called == []
+    assert "--all" in capsys.readouterr().out
+
+
+def test_main_all_scans_all(monkeypatch):
     monkeypatch.setattr(report, "generate_reviews_for_all", lambda **k: (2, 0))
-    assert report.main([]) == 0
+    assert report.main(["--all"]) == 0
 
 
 def test_main_from_crawl(monkeypatch):

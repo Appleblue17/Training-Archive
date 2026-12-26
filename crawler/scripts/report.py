@@ -508,6 +508,7 @@ def main(argv=None):
     argv = list(argv)
     args = [a for a in argv if not a.startswith("--")]
     from_crawl = "--from-crawl" in argv
+    scan_all = "--all" in argv
 
     # --links "link1,link2"：只对指定订阅链接的比赛生成（服务器 sync 补抓已过期
     # 比赛时，同一批爬取可能同时含历史比赛，历史比赛不生成报告，用 --links 过滤）。
@@ -554,6 +555,16 @@ def main(argv=None):
         status = generate_review(target)
         print(f"[report] {target}: {status}.")
         return 0 if status != "failed" else 1
+    if not scan_all:
+        print(
+            "[report] Refusing to scan all contests without --all: it would generate "
+            "reviews for every ended contest missing review.md, calling DeepSeek for "
+            "each (slow and token-consuming).\n"
+            "[report] Specify a contest folder or --links, or pass --all explicitly: "
+            "python3 ta.py report --all"
+        )
+        return 1
+    print("[report] --all: scanning every ended contest missing review.md ...")
     generated, failed = generate_reviews_for_all()
     print(f"[report] Generated {generated} review(s) ({failed} failed).")
     return 1 if failed else 0
