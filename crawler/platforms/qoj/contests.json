@@ -5730,5 +5730,79 @@
         "link": "https://qoj.ac/contest/4607/problem/23604"
       }
     ]
+  },
+  {
+    "name": "The 4th Universal Cup. Stage 26: Grand Prix of Guangdong",
+    "date": "2026-12-26",
+    "link": "https://qoj.ac/contest/3874",
+    "start_time": "2026-12-26T09:07:28+08:00",
+    "end_time": "2026-12-26T14:07:28+08:00",
+    "problems": [
+      {
+        "letter": "A",
+        "name": "Hi Young Guangzhou",
+        "link": "https://qoj.ac/contest/3874/problem/14972"
+      },
+      {
+        "letter": "B",
+        "name": "Welcome to Math Kingdom!",
+        "link": "https://qoj.ac/contest/3874/problem/14973"
+      },
+      {
+        "letter": "C",
+        "name": "Shiroi Album II",
+        "link": "https://qoj.ac/contest/3874/problem/14974"
+      },
+      {
+        "letter": "D",
+        "name": "Judgment of Mahou Shoujo",
+        "link": "https://qoj.ac/contest/3874/problem/14975"
+      },
+      {
+        "letter": "E",
+        "name": "Hoshizora",
+        "link": "https://qoj.ac/contest/3874/problem/14976"
+      },
+      {
+        "letter": "F",
+        "name": "Sakura no Mahou",
+        "link": "https://qoj.ac/contest/3874/problem/14977"
+      },
+      {
+        "letter": "G",
+        "name": "Stop Plang!",
+        "link": "https://qoj.ac/contest/3874/problem/14978"
+      },
+      {
+        "letter": "H",
+        "name": "Shiratama",
+        "link": "https://qoj.ac/contest/3874/problem/14979"
+      },
+      {
+        "letter": "I",
+        "name": "Embedding Trees",
+        "link": "https://qoj.ac/contest/3874/problem/14980"
+      },
+      {
+        "letter": "J",
+        "name": "Hiking Trip",
+        "link": "https://qoj.ac/contest/3874/problem/14981"
+      },
+      {
+        "letter": "K",
+        "name": "0721 Master",
+        "link": "https://qoj.ac/contest/3874/problem/14982"
+      },
+      {
+        "letter": "L",
+        "name": "Senren Banka",
+        "link": "https://qoj.ac/contest/3874/problem/14983"
+      },
+      {
+        "letter": "M",
+        "name": "Put Happiness in your Pocket",
+        "link": "https://qoj.ac/contest/3874/problem/14984"
+      }
+    ]
   }
 ]

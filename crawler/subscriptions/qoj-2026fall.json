@@ -40,5 +40,11 @@
     "link": "https://qoj.ac/contest/4607",
     "comments": "",
     "enabled": true
+  },
+  {
+    "platform": "qoj",
+    "link": "https://qoj.ac/contest/3874",
+    "comments": "",
+    "enabled": true
   }
 ]
