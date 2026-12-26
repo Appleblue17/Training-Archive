@@ -241,3 +241,45 @@ def test_main_from_crawl(monkeypatch):
     monkeypatch.setattr(report, "load_new_contests", lambda: ["contests/a", "contests/b"])
     monkeypatch.setattr(report, "generate_review", lambda f: "generated")
     assert report.main(["--from-crawl"]) == 0
+
+def test_build_prompt_uses_only_in_window_solved_data(tmp_path, monkeypatch):
+    monkeypatch.setattr(report, "TEMPLATE_PATH", str(tmp_path / "nope.md"))
+    subs = [
+        {"submission_id": "1", "status": "AC", "language": "C++",
+         "problem_link": "https://qoj.ac/problem/1",
+         "submit_time": "2026-01-01T09:00:00+08:00"},
+        {"submission_id": "2", "status": "AC", "language": "C++",
+         "problem_link": "https://qoj.ac/problem/2",
+         "submit_time": "2026-01-01T20:00:00+08:00"},
+    ]
+    folder = _make_contest(tmp_path, submissions=subs)
+    pdir = folder / "problems" / "A"
+    pdir.mkdir(parents=True)
+    (pdir / "problem.json").write_text(json.dumps({
+        "name": "Sum", "link": "https://qoj.ac/problem/1",
+        "solved": True, "solve_time": "2026-01-01T23:00:00+08:00",
+    }), encoding="utf-8")
+    bdir = folder / "problems" / "B"
+    bdir.mkdir(parents=True)
+    (bdir / "problem.json").write_text(json.dumps({
+        "name": "Hard", "link": "https://qoj.ac/problem/2",
+        "solved": True, "solve_time": "2026-01-01T23:00:00+08:00",
+    }), encoding="utf-8")
+    prompt = report.build_prompt(str(folder))
+    # A 在窗口内 AC：solve_time 用窗口内的 09:00，而不是 problem.json 的 23:00
+    assert "solve_time: 2026-01-01T09:00:00+08:00" in prompt
+    # B 只有赛后提交：不出现任何 20/23 点的提交或 solve_time
+    assert "2026-01-01T20:00:00+08:00" not in prompt
+    assert "2026-01-01T23:00:00+08:00" not in prompt
+
+
+def test_build_prompt_marks_unsolved_without_in_window_ac(tmp_path, monkeypatch):
+    monkeypatch.setattr(report, "TEMPLATE_PATH", str(tmp_path / "nope.md"))
+    folder = _make_contest(tmp_path, submissions=[_sub("1")])
+    pdir = folder / "problems" / "A"
+    pdir.mkdir(parents=True)
+    (pdir / "problem.json").write_text(json.dumps({
+        "name": "Sum", "link": "https://qoj.ac/problem/1",
+    }), encoding="utf-8")
+    prompt = report.build_prompt(str(folder))
+    assert "- solved: 否" in prompt

@@ -150,11 +150,15 @@ def _problem_id_from_link(link):
     return None
 
 
-def _build_problems_block(problems_map, contest_folder):
+def _build_problems_block(problems_map, contest_folder, in_window_solved=None):
     """题目列表块：每题含元数据（link/时限/内存/solved）+ 完整题面（statement.md）。
 
     statement.md 由爬虫生成，首行为 "## <letter>. <name>" 标题，
     与本块开头的 "### <letter>. <name>" 重复，注入时丢弃首行。
+
+    in_window_solved: 比赛窗口内 AC 的 {letter: submit_time}。problem.json 的
+    solved/solve_time 由爬虫按全部提交更新，会含赛后补题；传入后用窗口内结果
+    覆盖，避免把赛后 AC 当比赛成绩送给 LLM。
     """
     lines = []
     if not problems_map:
@@ -170,7 +174,15 @@ def _build_problems_block(problems_map, contest_folder):
             lines.append(f"- time_limit: {entry['time_limit']}")
         if entry.get("memory_limit"):
             lines.append(f"- memory_limit: {entry['memory_limit']}")
-        if entry.get("solved"):
+        if in_window_solved is not None:
+            if letter in in_window_solved:
+                solved_line = "- solved: 是"
+                if in_window_solved[letter]:
+                    solved_line += f"（solve_time: {in_window_solved[letter]}）"
+                lines.append(solved_line)
+            else:
+                lines.append("- solved: 否")
+        elif entry.get("solved"):
             solved_line = "- solved: 是"
             if entry.get("solve_time"):
                 solved_line += f"（solve_time: {entry['solve_time']}）"
@@ -353,8 +365,20 @@ def build_prompt(contest_folder):
         info_lines.append(f"- 结束：{contest['end_time']}")
     contest_info = "\n".join(info_lines)
 
+    # 比赛窗口内各题首个 AC（problem.json 的 solve_time 含赛后补题，不能直接用）
+    in_window_solved = {}
+    for sub in submissions:
+        if sub.get("status") != "AC":
+            continue
+        letter = letter_for(sub)
+        t = sub.get("submit_time") or ""
+        if letter not in in_window_solved or (t and t < in_window_solved[letter]):
+            in_window_solved[letter] = t
+
     # 题目块（含完整题面）优先保留；提交源码按剩余预算截断
-    problems_block = _build_problems_block(problems_map, contest_folder)
+    problems_block = _build_problems_block(
+        problems_map, contest_folder, in_window_solved
+    )
 
     template = _load_template()
     prefix = template.replace("{{contest_info}}", contest_info).replace(
