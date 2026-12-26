@@ -283,3 +283,18 @@ def test_build_prompt_marks_unsolved_without_in_window_ac(tmp_path, monkeypatch)
     }), encoding="utf-8")
     prompt = report.build_prompt(str(folder))
     assert "- solved: 否" in prompt
+
+def test_main_commit_flag_calls_auto_commit(monkeypatch):
+    calls = []
+    monkeypatch.setattr(report, "_auto_commit", lambda n: calls.append(n))
+    monkeypatch.setattr(report, "generate_review", lambda target: "generated")
+    assert report.main(["--commit", "contests/x"]) == 0
+    assert calls == [1]
+
+
+def test_main_without_commit_flag_does_not_commit(monkeypatch):
+    calls = []
+    monkeypatch.setattr(report, "_auto_commit", lambda n: calls.append(n))
+    monkeypatch.setattr(report, "generate_review", lambda target: "generated")
+    assert report.main(["contests/x"]) == 0
+    assert calls == []

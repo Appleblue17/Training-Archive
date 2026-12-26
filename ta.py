@@ -20,6 +20,7 @@
     python3 ta.py report --links <url>          为指定订阅链接生成复盘报告
     python3 ta.py report "contests/<文件夹>"    为指定比赛文件夹生成复盘报告
     python3 ta.py report --all                  补生成全部缺 review 的已结束比赛（需显式确认）
+    # report 成功后会在 deploy 分支自动 commit+push（加 --no-commit 可跳过）
     python3 ta.py qq-share --links <url>        QQ 群分享
     python3 ta.py qq-bot run|once               QQ 机器人前台运行
     python3 ta.py e2e check|unit|offline|live|service|events   端到端测试
@@ -167,6 +168,9 @@ def main(argv):
 
     if cmd in ("login",) and not rest:
         rest = ["qoj"]
+    if cmd == "report" and "--no-commit" not in rest:
+        # 手动补生成 review 后与 daemon 流程一致：在 deploy 分支自动 commit+push
+        rest = [*rest, "--commit"]
     if cmd == "install" and sys.platform.startswith("linux") and shutil.which("xvfb-run"):
         # Linux 服务默认用 xvfb-run 包裹，避免无 DISPLAY 时非无头 Chrome 起不来
         if "--xvfb" not in rest:
