@@ -45,8 +45,14 @@ def parse_args():
 
 
 def stdin_ready():
-    """在本机终端按 Enter 也能提前结束（便于登录成功但检测不到时手动收尾）。"""
+    """在本机终端按 Enter 也能提前结束（便于登录成功但检测不到时手动收尾）。
+
+    非交互式运行（nohup / 后台重定向，stdin 为 /dev/null）时 select 会立刻返回
+    EOF 可读，必须用 isatty 排除，否则脚本会一启动就退出。
+    """
     try:
+        if not sys.stdin.isatty():
+            return False
         return bool(select.select([sys.stdin], [], [], 0)[0])
     except Exception:
         return False
