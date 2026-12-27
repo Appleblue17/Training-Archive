@@ -21,6 +21,8 @@
     python3 ta.py report "contests/<文件夹>"    为指定比赛文件夹生成复盘报告
     python3 ta.py report --all                  补生成全部缺 review 的已结束比赛（需显式确认）
     # report 成功后会在 deploy 分支自动 commit+push（加 --no-commit 可跳过）
+    python3 ta.py pack "contests/<文件夹>"      生成资料包 资料.zip（题面/题解 + 赛内提交）
+    python3 ta.py pack --all [--force]          为所有已有 review 的比赛补生成资料包
     python3 ta.py qq-share --links <url>        QQ 群分享
     python3 ta.py qq-bot run|once               QQ 机器人前台运行
     python3 ta.py e2e check|unit|offline|live|service|events   端到端测试
@@ -56,6 +58,7 @@ SCRIPTS = {
     "login": "manual_login.py",
     "task": "scheduled_task.py",
     "report": "report.py",
+    "pack": "contest_archive.py",
     "qq-share": "qq_share.py",
     "qq-bot": "qq_bot.py",
     "alarm": "alarm.py",
@@ -168,8 +171,8 @@ def main(argv):
 
     if cmd in ("login",) and not rest:
         rest = ["qoj"]
-    if cmd == "report" and "--no-commit" not in rest:
-        # 手动补生成 review 后与 daemon 流程一致：在 deploy 分支自动 commit+push
+    if cmd in ("report", "pack") and "--no-commit" not in rest:
+        # 手动生成 review / 资料包后与 daemon 流程一致：在 deploy 分支自动 commit+push
         rest = [*rest, "--commit"]
     if cmd == "install" and sys.platform.startswith("linux") and shutil.which("xvfb-run"):
         # Linux 服务默认用 xvfb-run 包裹，避免无 DISPLAY 时非无头 Chrome 起不来

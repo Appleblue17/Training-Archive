@@ -15,6 +15,7 @@
 
 ### Added
 
+- **比赛资料打包（`资料.zip`）**（`crawler/scripts/contest_archive.py`、`ta.py pack`）：与 report 同步生成；包含比赛根目录资料（题面/题解等）、按题目整理的赛内提交源码（`problems/<letter>/submissions/`，排除赛后提交）以及 `submissions.md` 元数据表（评测结果/语言/提交时间/用时/内存/代码长度/源码文件）；前端比赛文件列表识别 `.zip` 等压缩包为「直接下载」（`downloadOnlyExtensions`），不进入展示页；受保护比赛跳过打包
 - **统一入口脚本 `ta.py`**：`python3 ta.py setup|run|sync|incremental|fire|remind|status|log|login|install|uninstall|install-qqbot|uninstall-qqbot|task|report|qq-share|qq-bot|alarm|clean-log|e2e|test`；自动使用项目 `.venv` Python（无需 activate），自动非无头并在无显示器的 Linux 上自动 `xvfb-run -a` 包裹；`install` 在 Linux 自动带 `--xvfb`
 - **QOJ session cookie 登录**（`QOJ_SESSION_COOKIE`）：登录页被 Cloudflare 拦截时，可直接填本地已登录浏览器的 `__Host-UOJSESSID`，爬虫跳过登录页直接恢复登录态（留空回退密码登录）
 - **持久化 Chrome profile + 手动登录**（`crawler/platforms/base.py`、`crawler/scripts/manual_login.py`）：

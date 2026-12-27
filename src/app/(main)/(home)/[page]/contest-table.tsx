@@ -7,6 +7,7 @@ import { ProblemInfoType, ContestInfoType, FileMetadataType, CodeFileType } from
 import MetaDataDisplay from "@/components/metadata-display";
 import { formatDate } from "@/utils/format";
 import { joinUrl } from "@/utils/url";
+import { downloadOnlyExtensions, PREFIX_URL } from "@/lib/global";
 import PlatformBadge from "@/components/platform-badge";
 import {
   CONTEST_METADATA_BANNER,
@@ -74,19 +75,37 @@ function ContestFileList({ files, relPath }: { files: FileMetadataType[]; relPat
         <Layers className="size-5" />
       </div>
       <div className="flex flex-1 items-center justify-start gap-6 rounded-lg border border-gray-500 bg-gray-800 px-4 py-2">
-        {files.map((file, idx) => (
-          <div key={idx} className="flex items-center justify-between">
-            <Link
-              href={joinUrl("/", "view", relPath, file.name!)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-100 transition-colors hover:text-blue-300"
-            >
-              <FileText className="inline-block size-4" />
-              <span className="ml-1">{file.name}</span>
-            </Link>
-          </div>
-        ))}
+        {files.map((file, idx) => {
+          const fileName = file.name ?? "";
+          const dot = fileName.lastIndexOf(".");
+          const ext = dot >= 0 ? fileName.slice(dot).toLowerCase() : "";
+          const isDownloadOnly = downloadOnlyExtensions.includes(ext);
+          const linkClass = "text-gray-100 transition-colors hover:text-blue-300";
+          return (
+            <div key={idx} className="flex items-center justify-between">
+              {isDownloadOnly ? (
+                <a
+                  href={joinUrl(PREFIX_URL, relPath, fileName)}
+                  download={fileName}
+                  className={linkClass}
+                >
+                  <FileText className="inline-block size-4" />
+                  <span className="ml-1">{fileName}</span>
+                </a>
+              ) : (
+                <Link
+                  href={joinUrl("/", "view", relPath, fileName)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  <FileText className="inline-block size-4" />
+                  <span className="ml-1">{fileName}</span>
+                </Link>
+              )}
+            </div>
+          );
+        })}
         {files.length === 0 && (
           <div className="text-gray-400">
             No contest files available... Add any statement or solution files to the contest folder?
