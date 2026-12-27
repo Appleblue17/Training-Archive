@@ -5804,5 +5804,79 @@
         "link": "https://qoj.ac/contest/3874/problem/14984"
       }
     ]
+  },
+  {
+    "name": "The 4th Universal Cup. Stage 25: Grand Prix of Zagreb",
+    "date": "2026-12-27",
+    "link": "https://qoj.ac/contest/3773",
+    "start_time": "2026-12-27T09:13:52+08:00",
+    "end_time": "2026-12-27T14:13:52+08:00",
+    "problems": [
+      {
+        "letter": "A",
+        "name": "Arrow Array",
+        "link": "https://qoj.ac/contest/3773/problem/18401"
+      },
+      {
+        "letter": "B",
+        "name": "Big Balls",
+        "link": "https://qoj.ac/contest/3773/problem/18402"
+      },
+      {
+        "letter": "C",
+        "name": "Crooked Cycles",
+        "link": "https://qoj.ac/contest/3773/problem/18403"
+      },
+      {
+        "letter": "D",
+        "name": "Dangerous Data",
+        "link": "https://qoj.ac/contest/3773/problem/18404"
+      },
+      {
+        "letter": "E",
+        "name": "Exchange Error",
+        "link": "https://qoj.ac/contest/3773/problem/18405"
+      },
+      {
+        "letter": "F",
+        "name": "Flipping Frenzy",
+        "link": "https://qoj.ac/contest/3773/problem/18406"
+      },
+      {
+        "letter": "G",
+        "name": "Grid Gradient",
+        "link": "https://qoj.ac/contest/3773/problem/18407"
+      },
+      {
+        "letter": "H",
+        "name": "Halfway Hawser",
+        "link": "https://qoj.ac/contest/3773/problem/18408"
+      },
+      {
+        "letter": "I",
+        "name": "Intricate Instrument",
+        "link": "https://qoj.ac/contest/3773/problem/18409"
+      },
+      {
+        "letter": "J",
+        "name": "Jolly Janes",
+        "link": "https://qoj.ac/contest/3773/problem/18410"
+      },
+      {
+        "letter": "K",
+        "name": "Kempt Kale",
+        "link": "https://qoj.ac/contest/3773/problem/18411"
+      },
+      {
+        "letter": "L",
+        "name": "Loop Land",
+        "link": "https://qoj.ac/contest/3773/problem/18412"
+      },
+      {
+        "letter": "M",
+        "name": "Maximum Mex",
+        "link": "https://qoj.ac/contest/3773/problem/18413"
+      }
+    ]
   }
 ]

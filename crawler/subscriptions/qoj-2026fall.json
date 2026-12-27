@@ -46,5 +46,12 @@
     "link": "https://qoj.ac/contest/3874",
     "comments": "",
     "enabled": true
+  },
+  {
+    "platform": "qoj",
+    "link": "https://qoj.ac/contest/3773",
+    "end_time": "2026-12-27T14:15:00+08:00",
+    "comments": "",
+    "enabled": true
   }
 ]

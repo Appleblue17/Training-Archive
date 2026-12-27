@@ -1014,5 +1014,29 @@
     "submit_time": "2026-11-06T13:01:46+08:00",
     "problem_link": "https://qoj.ac/contest/1447/problem/7931",
     "submission_link": "https://qoj.ac/submission/3386960"
+  },
+  {
+    "submission_id": "#3497998",
+    "problem_id": "25512",
+    "problem_name": "\u6d77\u795e",
+    "status": "AC",
+    "time": "73ms",
+    "memory": "8508kb",
+    "language": "C++14",
+    "submit_time": "2026-11-20T00:34:28+08:00",
+    "problem_link": "https://qoj.ac/contest/4707/problem/25512",
+    "submission_link": "https://qoj.ac/submission/3497998"
+  },
+  {
+    "submission_id": "#3495106",
+    "problem_id": "25410",
+    "problem_name": "Flames in Rotation",
+    "status": "AC",
+    "time": "1556ms",
+    "memory": "87824kb",
+    "language": "C++14",
+    "submit_time": "2026-11-19T17:37:10+08:00",
+    "problem_link": "https://qoj.ac/contest/4706/problem/25410",
+    "submission_link": "https://qoj.ac/submission/3495106"
   }
 ]
