@@ -21,7 +21,7 @@
     python3 ta.py report "contests/<文件夹>"    为指定比赛文件夹生成复盘报告
     python3 ta.py report --all                  补生成全部缺 review 的已结束比赛（需显式确认）
     # report 成功后会在 deploy 分支自动 commit+push（加 --no-commit 可跳过）
-    python3 ta.py pack "contests/<文件夹>"      生成 资料.zip（仅赛内提交记录，不含题面/题解）
+    python3 ta.py pack "contests/<文件夹>"      生成 submissions.zip（仅赛内提交记录，不含题面/题解）
     python3 ta.py pack --all [--force]          为所有已有 review 的比赛补生成资料包
     python3 ta.py qq-share --links <url>        QQ 群分享
     python3 ta.py qq-bot run|once               QQ 机器人前台运行

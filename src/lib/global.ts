@@ -93,6 +93,6 @@ export const allowedExtensions = [
   ".xml",
 ];
 
-// 仅提供直接下载、不做在线展示的文件类型（例如比赛资料包 资料.zip）。
+// 仅提供直接下载、不做在线展示的文件类型（例如比赛提交记录包 submissions.zip）。
 // 仍会出现在比赛文件列表里，但点击直接下载，不进入 /view 展示页。
 export const downloadOnlyExtensions = [".zip", ".7z", ".rar", ".tar", ".gz"];
