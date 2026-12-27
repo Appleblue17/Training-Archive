@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""资料打包：把一场比赛的资料与赛内提交整理为 zip（比赛目录下 资料.zip）。
+"""提交记录打包：把一场比赛的赛内提交整理为 zip（比赛目录下 资料.zip）。
 
+只包含提交记录，不包含爬取的题面/题解等资料（避免 zip 重复存放 PDF 导致仓库膨胀）。
 内容（顶层目录 = 比赛文件夹名）：
-- 比赛根目录资料：contest.json、题面/题解 PDF、review.md 等（不含原始 submissions.json 与 zip 自身）
+- contest.json：比赛信息
 - submissions.json：仅保留比赛结束前的提交（赛后补题排除）
 - submissions.md：按题目分组的提交元数据表（结果/语言/提交时间/用时/内存/代码长度/源码文件）
-- problems/<letter>/：problem.json、题面/题解、最新代码等；
-  submissions/<id>.<ext> 仅包含赛内提交源码
+- problems/<letter>/submissions/<id>.<ext>：仅赛内提交源码
 
 用法：
     python3 crawler/scripts/contest_archive.py "contests/<date> <name>" ...
@@ -225,30 +225,15 @@ def build_archive(contest_folder, out_name=ARCHIVE_NAME):
     )
 
     with zipfile.ZipFile(tmp_path, "w", zipfile.ZIP_DEFLATED) as zf:
-        # 根目录资料（跳过原始 submissions.json：用过滤后的版本替代）
-        for name in sorted(os.listdir(contest_folder)):
-            path = os.path.join(contest_folder, name)
-            if not os.path.isfile(path):
-                continue
-            if name in (out_name, out_name + ".tmp", "submissions.json"):
-                continue
-            zf.write(path, f"{top}/{name}")
+        # 只放提交记录：contest.json + 过滤后的 submissions.json + 元数据表 + 赛内源码
+        contest_json = os.path.join(contest_folder, "contest.json")
+        if os.path.isfile(contest_json):
+            zf.write(contest_json, f"{top}/contest.json")
         zf.writestr(f"{top}/submissions.json", json.dumps(submissions, ensure_ascii=False, indent=2))
         zf.writestr(f"{top}/submissions.md", submissions_md)
 
-        # 题目资料 + 赛内提交源码
-        for letter in sorted(problems_map):
+        for letter in sorted(groups):
             pdir = os.path.join(contest_folder, "problems", letter)
-            if not os.path.isdir(pdir):
-                continue
-            for name in sorted(os.listdir(pdir)):
-                path = os.path.join(pdir, name)
-                if not os.path.isfile(path):
-                    continue
-                if name.startswith("code."):
-                    # 最新代码可能来自赛后提交；赛内源码统一走 submissions/
-                    continue
-                zf.write(path, f"{top}/problems/{letter}/{name}")
             sdir = os.path.join(pdir, "submissions")
             for sub in sorted(groups.get(letter, []), key=lambda s: s.get("submit_time") or ""):
                 fn = _source_file(sdir, sub.get("submission_id"))
