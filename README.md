@@ -74,7 +74,7 @@ python3 ta.py login qoj    # 登录页被 Cloudflare 拦时手动登录（非无
 # 3. 其他入口（参数原样透传给 crawler/scripts/ 下对应脚本）
 python3 ta.py task --contests-only --links "https://qoj.ac/contest/123"   # scheduled_task.py
 python3 ta.py report --links "https://qoj.ac/contest/123"                 # report.py（成功后同步生成资料包）
-python3 ta.py pack "contests/2026-01-01 xxx"                              # contest_archive.py：生成 资料.zip
+python3 ta.py pack "contests/2026-01-01 xxx"                              # contest_archive.py：生成 submissions.zip
 python3 ta.py qq-share --links "https://qoj.ac/contest/123"               # qq_share.py
 python3 ta.py qq-bot run                                                  # qq_bot.py
 python3 ta.py test                                                        # 爬虫单元测试（先 ta.py setup --dev）

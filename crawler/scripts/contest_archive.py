@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""提交记录打包：把一场比赛的赛内提交整理为 zip（比赛目录下 资料.zip）。
+"""提交记录打包：把一场比赛的赛内提交整理为 zip（比赛目录下 submissions.zip）。
 
 只包含提交记录，不包含爬取的题面/题解等资料（避免 zip 重复存放 PDF 导致仓库膨胀）。
 内容（顶层目录 = 比赛文件夹名）：
@@ -20,7 +20,7 @@ import zipfile
 from datetime import datetime, timedelta, timezone
 
 beijing = timezone(timedelta(hours=8))
-ARCHIVE_NAME = "资料.zip"
+ARCHIVE_NAME = "submissions.zip"
 
 # 脚本位于 crawler/scripts/，仓库根为 ../../（使 crawler 包可导入）
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -203,7 +203,7 @@ def is_protected_contest(contest_folder):
 
 
 def build_archive(contest_folder, out_name=ARCHIVE_NAME):
-    """生成（或覆盖）比赛目录下的资料 zip，返回 zip 路径；受保护比赛返回 None。"""
+    """生成（或覆盖）比赛目录下的 submissions.zip，返回 zip 路径；受保护比赛返回 None。"""
     contest_folder = os.path.normpath(contest_folder)
     if is_protected_contest(contest_folder):
         print(f"[archive] Skip protected contest: {contest_folder}")
