@@ -3,7 +3,7 @@ import path from "path";
 
 import { ProblemInfoType, ContestInfoType } from "@/lib/types";
 import getFileMetadata from "@/utils/get-file-metadata";
-import { allowedExtensions } from "@/lib/global";
+import { allowedExtensions, downloadOnlyExtensions } from "@/lib/global";
 
 /**
  * 服务端数据读取模块。
@@ -25,7 +25,11 @@ function getFilesInfo(directory: string) {
     .filter((file) => {
       const fullPath = path.join(directory, file);
       const ext = path.extname(file).toLowerCase();
-      return fs.statSync(fullPath).isFile() && allowedExtensions.includes(ext) && ext !== ".json";
+      return (
+        fs.statSync(fullPath).isFile() &&
+        (allowedExtensions.includes(ext) || downloadOnlyExtensions.includes(ext)) &&
+        ext !== ".json"
+      );
     })
     .map((file) => {
       return getFileMetadata(path.join(directory, file), path.join(directory, file + ".json"));
