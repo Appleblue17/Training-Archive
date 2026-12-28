@@ -53,5 +53,11 @@
     "end_time": "2026-12-27T14:15:00+08:00",
     "comments": "",
     "enabled": true
+  },
+  {
+    "platform": "qoj",
+    "link": "https://qoj.ac/contest/3347",
+    "comments": "",
+    "enabled": true
   }
 ]

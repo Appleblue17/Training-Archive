@@ -5878,5 +5878,69 @@
         "link": "https://qoj.ac/contest/3773/problem/18413"
       }
     ]
+  },
+  {
+    "name": "The 4th Universal Cup. Stage 16: Grand Prix of Warsaw",
+    "date": "2026-12-28",
+    "link": "https://qoj.ac/contest/3347",
+    "start_time": "2026-12-28T09:14:03+08:00",
+    "end_time": "2026-12-28T14:14:03+08:00",
+    "problems": [
+      {
+        "letter": "A",
+        "name": "Three Castles",
+        "link": "https://qoj.ac/contest/3347/problem/17150"
+      },
+      {
+        "letter": "B",
+        "name": "Bitwise Beach",
+        "link": "https://qoj.ac/contest/3347/problem/17151"
+      },
+      {
+        "letter": "C",
+        "name": "Copy-paste",
+        "link": "https://qoj.ac/contest/3347/problem/17152"
+      },
+      {
+        "letter": "D",
+        "name": "Deque Sort",
+        "link": "https://qoj.ac/contest/3347/problem/17153"
+      },
+      {
+        "letter": "E",
+        "name": "Evaluation",
+        "link": "https://qoj.ac/contest/3347/problem/17154"
+      },
+      {
+        "letter": "F",
+        "name": "Fix the Coloring",
+        "link": "https://qoj.ac/contest/3347/problem/17155"
+      },
+      {
+        "letter": "G",
+        "name": "Good Permutations",
+        "link": "https://qoj.ac/contest/3347/problem/17156"
+      },
+      {
+        "letter": "H",
+        "name": "House",
+        "link": "https://qoj.ac/contest/3347/problem/17157"
+      },
+      {
+        "letter": "I",
+        "name": "Palindromes",
+        "link": "https://qoj.ac/contest/3347/problem/17158"
+      },
+      {
+        "letter": "J",
+        "name": "Jewel Guards",
+        "link": "https://qoj.ac/contest/3347/problem/17159"
+      },
+      {
+        "letter": "K",
+        "name": "Multiset Variance",
+        "link": "https://qoj.ac/contest/3347/problem/17160"
+      }
+    ]
   }
 ]
