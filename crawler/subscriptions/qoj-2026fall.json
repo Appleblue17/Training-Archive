@@ -60,5 +60,12 @@
     "comments": "",
     "enabled": true,
     "end_time": "2026-12-28T14:14:03+08:00"
+  },
+  {
+    "platform": "qoj",
+    "link": "https://qoj.ac/contest/2668",
+    "comments": "",
+    "enabled": true,
+    "end_time": "2026-12-30T14:15:00+08:00"
   }
 ]
